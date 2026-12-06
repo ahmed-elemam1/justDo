@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="core_notifications_channel_reminders">Напоминания о задачах</string>
+    <string name="core_notifications_channel_reminders_desc">Предупреждение незадолго до срока задачи</string>
+    <string name="core_notifications_channel_summary">Утренняя сводка</string>
+    <string name="core_notifications_channel_summary_desc">Ваш день одним взглядом, каждое утро</string>
+    <string name="core_notifications_summary_title">Доброе утро</string>
+    <string name="core_notifications_summary_title_named">Доброе утро, %1$s</string>
+    <string name="core_notifications_summary_more">и ещё %1$d</string>
+    <string name="core_notifications_due_at">Срок в %1$s</string>
+    <string name="core_notifications_due_tomorrow">Срок завтра в %1$s</string>
+    <string name="core_notifications_due_on">Срок %1$s в %2$s</string>
+    <string name="core_notifications_due_now">Срок сейчас</string>
+    <plurals name="core_notifications_in_minutes">
+        <item quantity="one">через %d мин</item>
+        <item quantity="few">через %d мин</item>
+        <item quantity="many">через %d мин</item>
+        <item quantity="other">через %d мин</item>
+    </plurals>
+    <string name="core_notifications_overdue">Просрочено</string>
+    <string name="core_notifications_was_due">срок был в %1$s</string>
+    <string name="core_notifications_done">Готово</string>
+    <string name="core_notifications_snooze">Через 15 мин</string>
+    <string name="core_notifications_tomorrow">Завтра</string>
+    <string name="core_notifications_marked_done">Выполнено</string>
+    <string name="core_notifications_done_today">%1$d из %2$d сегодня</string>
+    <string name="core_notifications_undo">Отменить</string>
+    <plurals name="core_notifications_reminders_count">
+        <item quantity="one">%d напоминание</item>
+        <item quantity="few">%d напоминания</item>
+        <item quantity="many">%d напоминаний</item>
+        <item quantity="other">%d напоминания</item>
+    </plurals>
+    <plurals name="core_notifications_summary_text">
+        <item quantity="one">%d задача на сегодня</item>
+        <item quantity="few">%d задачи на сегодня</item>
+        <item quantity="many">%d задач на сегодня</item>
+        <item quantity="other">%d задачи на сегодня</item>
+    </plurals>
+    <string name="core_notifications_first_at">первая в %1$s</string>
+    <string name="core_notifications_today">Сегодня</string>
+    <string name="core_notifications_open_today">Открыть сегодня</string>
+    <string name="core_notifications_add_task">Добавить задачу</string>
+</resources>

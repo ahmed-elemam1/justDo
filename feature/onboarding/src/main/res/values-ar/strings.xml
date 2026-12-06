@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_onboarding_skip">تخطٍّ</string>
+    <string name="feature_onboarding_next">التالي</string>
+    <string name="feature_onboarding_get_started">لنبدأ</string>
+    <string name="feature_onboarding_back">رجوع</string>
+    <string name="feature_onboarding_plan_title">خطّط ليومك في دقيقة</string>
+    <string name="feature_onboarding_plan_body">دوّن ما يدور في بالك وحدّد له وقتًا، ويتكفّل justDo بترتيب القائمة.</string>
+    <string name="feature_onboarding_projects_title">اجمع المهام في مشاريع</string>
+    <string name="feature_onboarding_projects_body">العمل، الدراسة، البيت: افصل كلًّا منها، واعرف بنظرة واحدة إلى أين وصلت.</string>
+    <string name="feature_onboarding_finish_title">أنجز ما يهمّك</string>
+    <string name="feature_onboarding_finish_body">أنهِ مهامك واحدة تلو الأخرى، وشاهد يومك يكتمل، ويصلك تذكير لطيف قبل أن يفوتك شيء.</string>
+    <string name="feature_onboarding_language_title">اختر لغتك</string>
+    <string name="feature_onboarding_language_body">اخترنا لغة هاتفك، ويمكنك تغييرها متى شئت من «حسابي».</string>
+    <string name="feature_onboarding_profile_title">اجعله لك</string>
+    <string name="feature_onboarding_profile_body">أضف صورة وأخبرنا بماذا نناديك. كلاهما اختياري، ويمكنك تغييرهما لاحقًا من «حسابي».</string>
+    <string name="feature_onboarding_add_photo">إضافة صورة</string>
+    <string name="feature_onboarding_add_photo_a11y">أضف صورة أو صورة رمزية</string>
+    <string name="feature_onboarding_change_photo_a11y">غيّر صورتك</string>
+    <string name="feature_onboarding_photo_hint">من المعرض أو الكاميرا</string>
+    <string name="feature_onboarding_photo_change_hint">اضغط للتغيير</string>
+    <string name="feature_onboarding_pick_avatar">أو اختر صورة رمزية</string>
+    <string name="feature_onboarding_more_avatars">المزيد من الصور الرمزية</string>
+    <string name="feature_onboarding_greeting_preview">سنحيّيك هكذا: %1$s</string>
+    <string name="feature_onboarding_name_label">اسمك</string>
+    <string name="feature_onboarding_name_placeholder">مثال: سارة</string>
+    <string name="feature_onboarding_continue">متابعة</string>
+    <string name="feature_onboarding_maybe_later">لاحقًا</string>
+    <string name="feature_onboarding_step">الخطوة %1$d من %2$d</string>
+    <string name="feature_onboarding_sample_walk">مشي 20 دقيقة</string>
+    <string name="feature_onboarding_sample_morning">الصباح</string>
+    <string name="feature_onboarding_sample_sketch">رسم شاشة السلّة</string>
+    <string name="feature_onboarding_sample_grocery">تطبيق البقالة</string>
+    <string name="feature_onboarding_sample_plumber">الاتصال بالسبّاك</string>
+    <string name="feature_onboarding_sample_home">البيت</string>
+    <string name="feature_onboarding_sample_last_one">بقيت واحدة. تقدر عليها.</string>
+    <string name="feature_onboarding_sample_open">فتح</string>
+    <string name="feature_onboarding_sample_chapter">إنهاء الفصل الرابع</string>
+    <string name="feature_onboarding_sample_reading">قائمة القراءة</string>
+    <string name="feature_onboarding_photo_error">تعذّر استخدام هذه الصورة. جرّب صورة أخرى.</string>
+</resources>

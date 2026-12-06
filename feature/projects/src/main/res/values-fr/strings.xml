@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_projects_title">Projets</string>
+    <string name="feature_projects_summary">%1$d actifs · %2$s</string>
+    <string name="feature_projects_search">Rechercher</string>
+    <string name="feature_projects_new">Nouveau</string>
+    <string name="feature_projects_filter_active">Actifs</string>
+    <string name="feature_projects_filter_completed">Terminés</string>
+    <string name="feature_projects_filter_archived">Archivés</string>
+    <string name="feature_projects_tile_left">%1$s · %2$d restantes</string>
+    <string name="feature_projects_tile_all_done">%1$s · tout est fait</string>
+    <string name="feature_projects_tile_empty">Pas encore de tâches</string>
+    <string name="feature_projects_due_soon">Bientôt</string>
+    <plurals name="feature_projects_days_left">
+        <item quantity="one">%d jour restant</item>
+        <item quantity="many">%d jours restants</item>
+        <item quantity="other">%d jours restants</item>
+    </plurals>
+    <string name="feature_projects_ends_today">Se termine aujourd’hui</string>
+    <plurals name="feature_projects_ended_ago">
+        <item quantity="one">Terminé il y a %d jour</item>
+        <item quantity="many">Terminé il y a %d jours</item>
+        <item quantity="other">Terminé il y a %d jours</item>
+    </plurals>
+    <string name="feature_projects_progress_count">%1$d tâches sur %2$d</string>
+    <string name="feature_projects_ends_on">Se termine le %1$s</string>
+    <string name="feature_projects_empty_active_title">Aucun projet actif</string>
+    <string name="feature_projects_empty_active_body">Lance un projet pour regrouper les tâches liées.</string>
+    <string name="feature_projects_empty_completed_title">Rien de terminé pour l’instant</string>
+    <string name="feature_projects_empty_completed_body">Termine toutes les tâches d’un projet et il apparaîtra ici.</string>
+    <string name="feature_projects_empty_archived_title">Aucun projet archivé</string>
+    <string name="feature_projects_empty_archived_body">Archive un projet depuis sa page pour le ranger sans rien perdre.</string>
+    <string name="feature_projects_new_project">Nouveau projet</string>
+</resources>

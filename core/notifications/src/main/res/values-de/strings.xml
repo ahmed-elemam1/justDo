@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="core_notifications_channel_reminders">Aufgaben-Erinnerungen</string>
+    <string name="core_notifications_channel_reminders_desc">Ein kurzer Hinweis, bevor eine Aufgabe fällig ist</string>
+    <string name="core_notifications_channel_summary">Morgenübersicht</string>
+    <string name="core_notifications_channel_summary_desc">Dein Tag auf einen Blick, jeden Morgen</string>
+    <string name="core_notifications_summary_title">Guten Morgen</string>
+    <string name="core_notifications_summary_title_named">Guten Morgen, %1$s</string>
+    <string name="core_notifications_summary_more">+%1$d weitere</string>
+    <string name="core_notifications_due_at">Fällig um %1$s</string>
+    <string name="core_notifications_due_tomorrow">Fällig morgen um %1$s</string>
+    <string name="core_notifications_due_on">Fällig am %1$s um %2$s</string>
+    <string name="core_notifications_due_now">Jetzt fällig</string>
+    <plurals name="core_notifications_in_minutes">
+        <item quantity="one">in %d Min.</item>
+        <item quantity="other">in %d Min.</item>
+    </plurals>
+    <string name="core_notifications_overdue">Überfällig</string>
+    <string name="core_notifications_was_due">war fällig um %1$s</string>
+    <string name="core_notifications_done">Erledigt</string>
+    <string name="core_notifications_snooze">In 15 Min.</string>
+    <string name="core_notifications_tomorrow">Morgen</string>
+    <string name="core_notifications_marked_done">Erledigt</string>
+    <string name="core_notifications_done_today">%1$d von %2$d heute</string>
+    <string name="core_notifications_undo">Rückgängig</string>
+    <plurals name="core_notifications_reminders_count">
+        <item quantity="one">%d Erinnerung</item>
+        <item quantity="other">%d Erinnerungen</item>
+    </plurals>
+    <plurals name="core_notifications_summary_text">
+        <item quantity="one">%d Aufgabe heute</item>
+        <item quantity="other">%d Aufgaben heute</item>
+    </plurals>
+    <string name="core_notifications_first_at">erste um %1$s</string>
+    <string name="core_notifications_today">Heute</string>
+    <string name="core_notifications_open_today">Heute öffnen</string>
+    <string name="core_notifications_add_task">Aufgabe hinzufügen</string>
+</resources>

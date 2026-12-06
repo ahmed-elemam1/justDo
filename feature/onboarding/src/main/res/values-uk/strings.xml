@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_onboarding_skip">Пропустити</string>
+    <string name="feature_onboarding_next">Далі</string>
+    <string name="feature_onboarding_get_started">Почати</string>
+    <string name="feature_onboarding_back">Назад</string>
+    <string name="feature_onboarding_plan_title">Сплануйте день за хвилину</string>
+    <string name="feature_onboarding_plan_body">Запишіть, що спадає на думку, призначте час, а justDo наведе лад у списку.</string>
+    <string name="feature_onboarding_projects_title">Об’єднуйте завдання в проєкти</string>
+    <string name="feature_onboarding_projects_body">Робота, навчання, дім: тримайте все окремо й одразу бачте, на якому ви етапі.</string>
+    <string name="feature_onboarding_finish_title">Доводьте до кінця головне</string>
+    <string name="feature_onboarding_finish_body">Позначайте виконане, дивіться, як просувається день, і отримуйте м’яке нагадування, поки нічого не втрачено.</string>
+    <string name="feature_onboarding_language_title">Виберіть мову</string>
+    <string name="feature_onboarding_language_body">Ми вибрали мову вашого телефона. Її можна змінити будь-коли в профілі.</string>
+    <string name="feature_onboarding_profile_title">Зробіть застосунок своїм</string>
+    <string name="feature_onboarding_profile_body">Додайте картинку й скажіть, як до вас звертатися. Це необов’язково, і все можна змінити пізніше в профілі.</string>
+    <string name="feature_onboarding_add_photo">Додати фото</string>
+    <string name="feature_onboarding_add_photo_a11y">Додати фото або аватар</string>
+    <string name="feature_onboarding_change_photo_a11y">Змінити картинку</string>
+    <string name="feature_onboarding_photo_hint">З галереї або камери</string>
+    <string name="feature_onboarding_photo_change_hint">Натисніть, щоб змінити</string>
+    <string name="feature_onboarding_pick_avatar">Або виберіть аватар</string>
+    <string name="feature_onboarding_more_avatars">Інші аватари</string>
+    <string name="feature_onboarding_greeting_preview">Ми вітатимемо вас так: %1$s</string>
+    <string name="feature_onboarding_name_label">Ваше ім’я</string>
+    <string name="feature_onboarding_name_placeholder">Наприклад, Сара</string>
+    <string name="feature_onboarding_continue">Продовжити</string>
+    <string name="feature_onboarding_maybe_later">Можливо, пізніше</string>
+    <string name="feature_onboarding_step">Крок %1$d з %2$d</string>
+    <string name="feature_onboarding_sample_walk">Прогулянка 20 хвилин</string>
+    <string name="feature_onboarding_sample_morning">Ранок</string>
+    <string name="feature_onboarding_sample_sketch">Накидати екран кошика</string>
+    <string name="feature_onboarding_sample_grocery">Застосунок для покупок</string>
+    <string name="feature_onboarding_sample_plumber">Подзвонити сантехніку</string>
+    <string name="feature_onboarding_sample_home">Дім</string>
+    <string name="feature_onboarding_sample_last_one">Останнє. Ви впораєтеся!</string>
+    <string name="feature_onboarding_sample_open">Відкрити</string>
+    <string name="feature_onboarding_sample_chapter">Дочитати 4-й розділ</string>
+    <string name="feature_onboarding_sample_reading">Що почитати</string>
+    <string name="feature_onboarding_photo_error">Не вдалося використати це зображення. Спробуйте інше.</string>
+</resources>

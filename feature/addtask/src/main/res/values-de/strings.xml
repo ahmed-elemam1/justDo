@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_addtask_title">Neue Aufgabe</string>
+    <string name="feature_addtask_close">Schließen</string>
+    <string name="feature_addtask_task_label">Aufgabe</string>
+    <string name="feature_addtask_task_placeholder">Was steht an?</string>
+    <string name="feature_addtask_title_error">Gib deiner Aufgabe einen Titel</string>
+    <string name="feature_addtask_category">Kategorie</string>
+    <string name="feature_addtask_project">Projekt</string>
+    <string name="feature_addtask_no_project">Kein Projekt</string>
+    <string name="feature_addtask_date">Datum</string>
+    <string name="feature_addtask_time">Uhrzeit</string>
+    <string name="feature_addtask_no_time">Jederzeit</string>
+    <string name="feature_addtask_today">Heute</string>
+    <string name="feature_addtask_tomorrow">Morgen</string>
+    <string name="feature_addtask_remind_me">Erinnern</string>
+    <string name="feature_addtask_remind_before">%1$s vorher</string>
+    <string name="feature_addtask_remind_needs_time">Lege eine Uhrzeit fest, um erinnert zu werden</string>
+    <string name="feature_addtask_remind_off">Aus</string>
+    <plurals name="feature_addtask_minutes">
+        <item quantity="one">%d Min.</item>
+        <item quantity="other">%d Min.</item>
+    </plurals>
+    <string name="feature_addtask_one_hour">1 Std.</string>
+    <string name="feature_addtask_notes">Notizen</string>
+    <string name="feature_addtask_notes_placeholder">Details hinzufügen (optional)</string>
+    <string name="feature_addtask_save">Aufgabe hinzufügen</string>
+    <string name="feature_addtask_ok">OK</string>
+    <string name="feature_addtask_cancel">Abbrechen</string>
+    <string name="feature_addtask_clear">Löschen</string>
+    <string name="feature_addtask_pick_time">Uhrzeit wählen</string>
+    <string name="feature_addtask_edit_title">Aufgabe bearbeiten</string>
+    <string name="feature_addtask_save_changes">Änderungen speichern</string>
+</resources>

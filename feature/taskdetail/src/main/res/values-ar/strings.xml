@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_taskdetail_title">المهمة</string>
+    <string name="feature_taskdetail_edit">تعديل المهمة</string>
+    <string name="feature_taskdetail_more">خيارات إضافية</string>
+    <string name="feature_taskdetail_delete">حذف المهمة</string>
+    <string name="feature_taskdetail_delete_title">حذف «%1$s»؟</string>
+    <string name="feature_taskdetail_delete_body">لا يمكن التراجع عن ذلك.</string>
+    <string name="feature_taskdetail_delete_confirm">حذف</string>
+    <string name="feature_taskdetail_cancel">إلغاء</string>
+    <string name="feature_taskdetail_project">المشروع</string>
+    <string name="feature_taskdetail_no_project">بلا مشروع</string>
+    <string name="feature_taskdetail_due">الموعد</string>
+    <string name="feature_taskdetail_no_date">بلا تاريخ</string>
+    <string name="feature_taskdetail_reminder">التذكير</string>
+    <string name="feature_taskdetail_no_reminder">بلا تذكير</string>
+    <plurals name="feature_taskdetail_reminder_minutes">
+        <item quantity="zero">قبلها بـ%d دقيقة</item>
+        <item quantity="one">قبلها بدقيقة</item>
+        <item quantity="two">قبلها بدقيقتين</item>
+        <item quantity="few">قبلها بـ%d دقائق</item>
+        <item quantity="many">قبلها بـ%d دقيقة</item>
+        <item quantity="other">قبلها بـ%d دقيقة</item>
+    </plurals>
+    <string name="feature_taskdetail_reminder_hour">قبلها بساعة</string>
+    <string name="feature_taskdetail_added">أُضيفت</string>
+    <string name="feature_taskdetail_completed">أُنجزت</string>
+    <string name="feature_taskdetail_today">اليوم</string>
+    <string name="feature_taskdetail_tomorrow">غدًا</string>
+    <string name="feature_taskdetail_yesterday">أمس</string>
+    <string name="feature_taskdetail_day_time">%1$s · %2$s</string>
+    <string name="feature_taskdetail_status">الحالة</string>
+    <string name="feature_taskdetail_mark_done">تحديد كمنجزة</string>
+    <string name="feature_taskdetail_mark_not_done">تحديد كغير منجزة</string>
+    <string name="feature_taskdetail_not_found">هذه المهمة لم تعد موجودة.</string>
+</resources>

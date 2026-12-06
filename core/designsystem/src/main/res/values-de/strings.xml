@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="core_designsystem_back">Zurück</string>
+    <string name="core_designsystem_create">Erstellen</string>
+    <string name="core_designsystem_today">Heute</string>
+    <plurals name="core_designsystem_focus_of_total">
+        <item quantity="one">von %d Aufgabe erledigt</item>
+        <item quantity="other">von %d Aufgaben erledigt</item>
+    </plurals>
+    <plurals name="core_designsystem_focus_done_a11y">
+        <item quantity="one">%1$d von %2$d Aufgabe erledigt</item>
+        <item quantity="other">%1$d von %2$d Aufgaben erledigt</item>
+    </plurals>
+    <string name="core_designsystem_mark_done">„%1$s“ als erledigt markieren</string>
+    <string name="core_designsystem_mark_not_done">„%1$s“ als nicht erledigt markieren</string>
+</resources>

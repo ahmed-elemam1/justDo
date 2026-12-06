@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_notifications_title">الإشعارات</string>
+    <string name="feature_notifications_settings">إعدادات الإشعارات</string>
+    <string name="feature_notifications_needs_attention">تحتاج انتباهك</string>
+    <string name="feature_notifications_coming_up_today">قادم · اليوم</string>
+    <string name="feature_notifications_coming_up_tomorrow">قادم · غدًا</string>
+    <string name="feature_notifications_reminder_at">تذكير الساعة %1$s</string>
+    <string name="feature_notifications_reminder_at_project">تذكير الساعة %1$s · %2$s</string>
+    <string name="feature_notifications_was_due_at">كان موعدها الساعة %1$s</string>
+    <string name="feature_notifications_was_due">كان موعدها %1$s</string>
+    <string name="feature_notifications_was_due_day_time">كان موعدها %1$s، %2$s</string>
+    <string name="feature_notifications_yesterday">أمس</string>
+    <string name="feature_notifications_morning_summary">ملخّص الصباح</string>
+    <plurals name="feature_notifications_morning_summary_tasks">
+        <item quantity="zero">لا مهام مستحقة</item>
+        <item quantity="one">مهمة واحدة مستحقة</item>
+        <item quantity="two">مهمتان مستحقتان</item>
+        <item quantity="few">%d مهام مستحقة</item>
+        <item quantity="many">%d مهمة مستحقة</item>
+        <item quantity="other">%d مهمة مستحقة</item>
+    </plurals>
+    <string name="feature_notifications_morning_summary_none">لا شيء مستحق بعد</string>
+    <string name="feature_notifications_caught_up_title">كل شيء تحت السيطرة</string>
+    <string name="feature_notifications_caught_up_body">لا مهام متأخرة ولا تذكيرات قادمة. حدّد وقتًا وتذكيرًا لأي مهمة وستظهر هنا.</string>
+    <string name="feature_notifications_add_task">أضف مهمة</string>
+    <string name="feature_notifications_swipe_done">تمّت</string>
+    <string name="feature_notifications_swipe_tomorrow">غدًا</string>
+    <string name="feature_notifications_swipe_turn_off">إيقاف</string>
+    <string name="feature_notifications_done_message">تمّ إنجازها</string>
+    <string name="feature_notifications_moved_message">نُقلت إلى الغد</string>
+    <string name="feature_notifications_reminder_off_message">أُوقف التذكير</string>
+    <string name="feature_notifications_undo">تراجع</string>
+</resources>

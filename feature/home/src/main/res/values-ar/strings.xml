@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_home_today">اليوم</string>
+    <string name="feature_home_view_tasks">عرض المهام</string>
+    <string name="feature_home_in_progress">قيد التنفيذ</string>
+    <string name="feature_home_projects">المشاريع</string>
+    <string name="feature_home_see_all">عرض الكل</string>
+    <string name="feature_home_notifications">الإشعارات</string>
+    <string name="feature_home_open_profile">فتح حسابي</string>
+    <string name="feature_home_notifications_attention">الإشعارات، هناك ما يحتاج انتباهك</string>
+    <string name="feature_home_focus_all_done">أنجزت كل شيء. استمتع ببقية يومك.</string>
+    <string name="feature_home_focus_nothing_due">لا مهام لليوم.</string>
+    <plurals name="feature_home_focus_remaining">
+        <item quantity="zero">انتهيت من يومك.</item>
+        <item quantity="one">مهمة أخيرة ويصبح اليوم لك.</item>
+        <item quantity="two">مهمتان فقط وتنتهي. واصل!</item>
+        <item quantity="few">بقيت %d مهام. واصل، تقدر عليها.</item>
+        <item quantity="many">بقيت %d مهمة. واصل، تقدر عليها.</item>
+        <item quantity="other">بقيت %d مهمة. واصل، تقدر عليها.</item>
+    </plurals>
+    <string name="feature_home_progress_count">%1$d من %2$d</string>
+    <string name="feature_home_left">متبقٍ %1$d</string>
+    <string name="feature_home_due">الموعد %1$s</string>
+    <string name="feature_home_no_due">بلا موعد</string>
+    <string name="feature_home_empty_title">يومك خالٍ تمامًا</string>
+    <string name="feature_home_empty_body">أضف أول مهمة، أو ابدأ مشروعًا لتجمع المهام المترابطة معًا.</string>
+    <string name="feature_home_empty_add_task">أضف أول مهمة</string>
+    <string name="feature_home_empty_add_project">ابدأ مشروعًا</string>
+</resources>

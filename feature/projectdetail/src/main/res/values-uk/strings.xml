@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_projectdetail_title">Проєкт</string>
+    <string name="feature_projectdetail_more">Інші дії</string>
+    <string name="feature_projectdetail_archive">Архівувати проєкт</string>
+    <string name="feature_projectdetail_unarchive">Повернути з архіву</string>
+    <string name="feature_projectdetail_delete">Видалити проєкт</string>
+    <string name="feature_projectdetail_delete_title">Видалити «%1$s»?</string>
+    <plurals name="feature_projectdetail_delete_body">
+        <item quantity="one">Разом із ним буде видалено %d завдання. Цю дію не можна скасувати.</item>
+        <item quantity="few">Разом із ним буде видалено %d завдання. Цю дію не можна скасувати.</item>
+        <item quantity="many">Разом із ним буде видалено %d завдань. Цю дію не можна скасувати.</item>
+        <item quantity="other">Разом із ним буде видалено %d завдання. Цю дію не можна скасувати.</item>
+    </plurals>
+    <string name="feature_projectdetail_delete_body_empty">Цю дію не можна скасувати.</string>
+    <string name="feature_projectdetail_delete_confirm">Видалити</string>
+    <string name="feature_projectdetail_cancel">Скасувати</string>
+    <string name="feature_projectdetail_status_active">Активний</string>
+    <string name="feature_projectdetail_status_completed">Завершений</string>
+    <string name="feature_projectdetail_status_archived">В архіві</string>
+    <string name="feature_projectdetail_stat_tasks">Завдання</string>
+    <string name="feature_projectdetail_stat_done">Виконано</string>
+    <string name="feature_projectdetail_stat_left">Лишилося</string>
+    <string name="feature_projectdetail_range">%1$s – %2$s</string>
+    <string name="feature_projectdetail_started">Розпочато %1$s</string>
+    <string name="feature_projectdetail_section_open">Відкриті</string>
+    <string name="feature_projectdetail_section_done">Виконані</string>
+    <string name="feature_projectdetail_today">Сьогодні</string>
+    <string name="feature_projectdetail_tomorrow">Завтра</string>
+    <string name="feature_projectdetail_yesterday">Учора</string>
+    <string name="feature_projectdetail_no_date">Без дати</string>
+    <string name="feature_projectdetail_empty_title">Завдань поки немає</string>
+    <string name="feature_projectdetail_empty_body">Додайте перше завдання, і воно з’явиться тут.</string>
+    <string name="feature_projectdetail_add_task">Додати завдання</string>
+    <string name="feature_projectdetail_add_task_to_project">Додати завдання до цього проєкту</string>
+    <string name="feature_projectdetail_no_matches">Немає завдань за цим фільтром.</string>
+    <string name="feature_projectdetail_not_found">Цього проєкту більше немає.</string>
+</resources>

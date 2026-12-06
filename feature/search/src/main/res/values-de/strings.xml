@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_search_back">Zurück</string>
+    <string name="feature_search_placeholder">Aufgaben und Projekte suchen</string>
+    <string name="feature_search_clear">Suche löschen</string>
+    <string name="feature_search_filter_all">Alle</string>
+    <string name="feature_search_filter_tasks">Aufgaben</string>
+    <string name="feature_search_filter_projects">Projekte</string>
+    <string name="feature_search_section_projects">Projekte · %1$d</string>
+    <string name="feature_search_section_tasks">Aufgaben · %1$d</string>
+    <string name="feature_search_recent">Letzte Suchen</string>
+    <string name="feature_search_clear_recent">Löschen</string>
+    <string name="feature_search_hint_title">Alles finden</string>
+    <string name="feature_search_hint_body">Durchsuche deine Aufgaben und Projekte nach Namen oder Notizen.</string>
+    <string name="feature_search_no_results">Keine Ergebnisse für „%1$s“</string>
+    <string name="feature_search_no_results_body">Versuch ein anderes Wort oder prüf die Schreibweise.</string>
+    <string name="feature_search_today">Heute</string>
+    <string name="feature_search_tomorrow">Morgen</string>
+    <string name="feature_search_yesterday">Gestern</string>
+    <string name="feature_search_day_with_time">%1$s, %2$s</string>
+</resources>

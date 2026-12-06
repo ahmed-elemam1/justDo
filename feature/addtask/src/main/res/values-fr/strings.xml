@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_addtask_title">Nouvelle tâche</string>
+    <string name="feature_addtask_close">Fermer</string>
+    <string name="feature_addtask_task_label">Tâche</string>
+    <string name="feature_addtask_task_placeholder">Qu’as-tu à faire ?</string>
+    <string name="feature_addtask_title_error">Donne un titre à ta tâche</string>
+    <string name="feature_addtask_category">Catégorie</string>
+    <string name="feature_addtask_project">Projet</string>
+    <string name="feature_addtask_no_project">Aucun projet</string>
+    <string name="feature_addtask_date">Date</string>
+    <string name="feature_addtask_time">Heure</string>
+    <string name="feature_addtask_no_time">N’importe quand</string>
+    <string name="feature_addtask_today">Aujourd’hui</string>
+    <string name="feature_addtask_tomorrow">Demain</string>
+    <string name="feature_addtask_remind_me">Me le rappeler</string>
+    <string name="feature_addtask_remind_before">%1$s avant</string>
+    <string name="feature_addtask_remind_needs_time">Choisis une heure pour recevoir un rappel</string>
+    <string name="feature_addtask_remind_off">Non</string>
+    <plurals name="feature_addtask_minutes">
+        <item quantity="one">%d min</item>
+        <item quantity="many">%d min</item>
+        <item quantity="other">%d min</item>
+    </plurals>
+    <string name="feature_addtask_one_hour">1 heure</string>
+    <string name="feature_addtask_notes">Notes</string>
+    <string name="feature_addtask_notes_placeholder">Ajoute des détails (facultatif)</string>
+    <string name="feature_addtask_save">Ajouter la tâche</string>
+    <string name="feature_addtask_ok">OK</string>
+    <string name="feature_addtask_cancel">Annuler</string>
+    <string name="feature_addtask_clear">Effacer</string>
+    <string name="feature_addtask_pick_time">Choisir une heure</string>
+    <string name="feature_addtask_edit_title">Modifier la tâche</string>
+    <string name="feature_addtask_save_changes">Enregistrer</string>
+</resources>

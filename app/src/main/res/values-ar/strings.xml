@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_tasks">المهام</string>
+    <string name="nav_projects">المشاريع</string>
+    <string name="nav_profile">حسابي</string>
+    <string name="nav_create">إنشاء مهمة أو مشروع</string>
+    <string name="create_title">إضافة</string>
+    <string name="create_subtitle">ماذا تريد أن تضيف؟</string>
+    <string name="create_close">إغلاق</string>
+    <string name="create_new_task">مهمة جديدة</string>
+    <string name="create_new_task_body">شيء تنجزه، بموعد وتذكير</string>
+    <string name="create_new_project">مشروع جديد</string>
+    <string name="create_new_project_body">اجمع المهام المترابطة وتابع تقدّمها</string>
+    <string name="task_added">أُضيفت المهمة</string>
+    <string name="task_added_undo">تراجع</string>
+    <string name="task_added_today">اليوم</string>
+    <string name="task_added_tomorrow">غدًا</string>
+    <string name="task_added_detail">%1$s · %2$s</string>
+    <string name="task_added_when_with_time">%1$s، %2$s</string>
+</resources>

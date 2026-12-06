@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_calendar_today">اليوم</string>
+    <string name="feature_calendar_search">البحث في المهام</string>
+    <string name="feature_calendar_new">جديدة</string>
+    <string name="feature_calendar_done_today">أنجزت %1$d من %2$d اليوم</string>
+    <string name="feature_calendar_done_on_day">أُنجز %1$d من %2$d</string>
+    <string name="feature_calendar_nothing_scheduled">لا شيء مجدول</string>
+    <string name="feature_calendar_morning">الصباح</string>
+    <string name="feature_calendar_afternoon">بعد الظهر</string>
+    <string name="feature_calendar_evening">المساء</string>
+    <string name="feature_calendar_free_today">لا مهام لليوم</string>
+    <string name="feature_calendar_free_day">لا مهام يوم %1$s</string>
+    <string name="feature_calendar_free_body">استمتع بوقت الفراغ، أو خطّط لشيء بسيط في هذا اليوم.</string>
+    <string name="feature_calendar_add_task">أضف مهمة</string>
+    <string name="feature_calendar_no_matches">لا توجد مهام ضمن هذا الاختيار.</string>
+    <string name="feature_calendar_choose_month">%1$s، اختر شهرًا أو سنة</string>
+    <string name="feature_calendar_previous_month">الشهر السابق</string>
+    <string name="feature_calendar_next_month">الشهر التالي</string>
+    <string name="feature_calendar_previous_month_named">الشهر السابق، %1$s</string>
+    <string name="feature_calendar_next_month_named">الشهر التالي، %1$s</string>
+    <string name="feature_calendar_previous_year">السنة السابقة</string>
+    <string name="feature_calendar_next_year">السنة التالية</string>
+    <string name="feature_calendar_picker_choose_month">اختر شهرًا</string>
+    <string name="feature_calendar_picker_back_to_days">العودة إلى الأيام</string>
+    <string name="feature_calendar_close">إغلاق</string>
+    <string name="feature_calendar_day_today">اليوم، %1$s</string>
+    <string name="feature_calendar_day_has_tasks">%1$s، فيه مهام</string>
+</resources>

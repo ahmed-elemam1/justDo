@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="core_notifications_channel_reminders">تذكيرات المهام</string>
+    <string name="core_notifications_channel_reminders_desc">تنبيه قبل موعد المهمة</string>
+    <string name="core_notifications_channel_summary">ملخّص الصباح</string>
+    <string name="core_notifications_channel_summary_desc">يومك في لمحة، كل صباح</string>
+    <string name="core_notifications_summary_title">صباح الخير</string>
+    <string name="core_notifications_summary_title_named">صباح الخير يا %1$s</string>
+    <string name="core_notifications_summary_more">و%1$d غيرها</string>
+    <string name="core_notifications_due_at">موعدها %1$s</string>
+    <string name="core_notifications_due_tomorrow">موعدها غدًا، %1$s</string>
+    <string name="core_notifications_due_on">موعدها %1$s، %2$s</string>
+    <string name="core_notifications_due_now">موعدها الآن</string>
+    <plurals name="core_notifications_in_minutes">
+        <item quantity="zero">بعد %d دقيقة</item>
+        <item quantity="one">بعد دقيقة</item>
+        <item quantity="two">بعد دقيقتين</item>
+        <item quantity="few">بعد %d دقائق</item>
+        <item quantity="many">بعد %d دقيقة</item>
+        <item quantity="other">بعد %d دقيقة</item>
+    </plurals>
+    <string name="core_notifications_overdue">متأخرة</string>
+    <string name="core_notifications_was_due">كان موعدها %1$s</string>
+    <string name="core_notifications_done">تمّت</string>
+    <string name="core_notifications_snooze">أجّل 15 دقيقة</string>
+    <string name="core_notifications_tomorrow">غدًا</string>
+    <string name="core_notifications_marked_done">تمّ إنجازها</string>
+    <string name="core_notifications_done_today">%1$d من %2$d اليوم</string>
+    <string name="core_notifications_undo">تراجع</string>
+    <plurals name="core_notifications_reminders_count">
+        <item quantity="zero">%d تذكير</item>
+        <item quantity="one">تذكير واحد</item>
+        <item quantity="two">تذكيران</item>
+        <item quantity="few">%d تذكيرات</item>
+        <item quantity="many">%d تذكيرًا</item>
+        <item quantity="other">%d تذكير</item>
+    </plurals>
+    <plurals name="core_notifications_summary_text">
+        <item quantity="zero">%d مهمة اليوم</item>
+        <item quantity="one">مهمة واحدة اليوم</item>
+        <item quantity="two">مهمتان اليوم</item>
+        <item quantity="few">%d مهام اليوم</item>
+        <item quantity="many">%d مهمة اليوم</item>
+        <item quantity="other">%d مهمة اليوم</item>
+    </plurals>
+    <string name="core_notifications_first_at">أولها %1$s</string>
+    <string name="core_notifications_today">اليوم</string>
+    <string name="core_notifications_open_today">افتح اليوم</string>
+    <string name="core_notifications_add_task">أضف مهمة</string>
+</resources>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_projectdetail_title">Proyecto</string>
+    <string name="feature_projectdetail_more">Más opciones</string>
+    <string name="feature_projectdetail_archive">Archivar proyecto</string>
+    <string name="feature_projectdetail_unarchive">Desarchivar proyecto</string>
+    <string name="feature_projectdetail_delete">Eliminar proyecto</string>
+    <string name="feature_projectdetail_delete_title">¿Eliminar «%1$s»?</string>
+    <plurals name="feature_projectdetail_delete_body">
+        <item quantity="one">También se eliminará su tarea. No se puede deshacer.</item>
+        <item quantity="many">También se eliminarán sus %d tareas. No se puede deshacer.</item>
+        <item quantity="other">También se eliminarán sus %d tareas. No se puede deshacer.</item>
+    </plurals>
+    <string name="feature_projectdetail_delete_body_empty">No se puede deshacer.</string>
+    <string name="feature_projectdetail_delete_confirm">Eliminar</string>
+    <string name="feature_projectdetail_cancel">Cancelar</string>
+    <string name="feature_projectdetail_status_active">Activo</string>
+    <string name="feature_projectdetail_status_completed">Completado</string>
+    <string name="feature_projectdetail_status_archived">Archivado</string>
+    <string name="feature_projectdetail_stat_tasks">Tareas</string>
+    <string name="feature_projectdetail_stat_done">Hechas</string>
+    <string name="feature_projectdetail_stat_left">Quedan</string>
+    <string name="feature_projectdetail_range">%1$s – %2$s</string>
+    <string name="feature_projectdetail_started">Empezó el %1$s</string>
+    <string name="feature_projectdetail_section_open">Pendientes</string>
+    <string name="feature_projectdetail_section_done">Hechas</string>
+    <string name="feature_projectdetail_today">Hoy</string>
+    <string name="feature_projectdetail_tomorrow">Mañana</string>
+    <string name="feature_projectdetail_yesterday">Ayer</string>
+    <string name="feature_projectdetail_no_date">Sin fecha</string>
+    <string name="feature_projectdetail_empty_title">Aún no hay tareas</string>
+    <string name="feature_projectdetail_empty_body">Añade la primera tarea y aparecerá aquí.</string>
+    <string name="feature_projectdetail_add_task">Añadir tarea</string>
+    <string name="feature_projectdetail_add_task_to_project">Añadir una tarea a este proyecto</string>
+    <string name="feature_projectdetail_no_matches">Ninguna tarea coincide con este filtro.</string>
+    <string name="feature_projectdetail_not_found">Este proyecto ya no existe.</string>
+</resources>

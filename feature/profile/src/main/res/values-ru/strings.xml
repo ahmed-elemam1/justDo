@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_profile_title">Профиль</string>
+    <string name="feature_profile_add_name">Добавьте имя</string>
+    <string name="feature_profile_caption">Ваши планы одним взглядом</string>
+    <string name="feature_profile_edit">Изменить</string>
+    <string name="feature_profile_stat_done">Выполнено</string>
+    <string name="feature_profile_stat_streak">Серия</string>
+    <plurals name="feature_profile_streak_days">
+        <item quantity="one">%d день</item>
+        <item quantity="few">%d дня</item>
+        <item quantity="many">%d дней</item>
+        <item quantity="other">%d дня</item>
+    </plurals>
+    <string name="feature_profile_stat_projects">Проекты</string>
+    <string name="feature_profile_appearance">Оформление</string>
+    <string name="feature_profile_theme_system">Системная</string>
+    <string name="feature_profile_theme_light">Светлая</string>
+    <string name="feature_profile_theme_dark">Тёмная</string>
+    <string name="feature_profile_notifications">Уведомления</string>
+    <string name="feature_profile_reminders">Напоминания о задачах</string>
+    <string name="feature_profile_reminders_body">По умолчанию за 15 минут</string>
+    <string name="feature_profile_morning">Утренняя сводка</string>
+    <string name="feature_profile_morning_body">Каждый день в %1$s</string>
+    <string name="feature_profile_general">Общие</string>
+    <string name="feature_profile_week_start">Начало недели</string>
+    <string name="feature_profile_language">Язык</string>
+    <string name="feature_profile_language_phone_value">Как в телефоне (%1$s)</string>
+    <string name="feature_profile_language_phone">Язык телефона</string>
+    <string name="feature_profile_language_phone_unsupported">Пока недоступен, поэтому %1$s</string>
+    <string name="feature_profile_language_note">justDo использует язык телефона, если вы не выбрали другой здесь.</string>
+    <string name="feature_profile_language_available">Доступно в justDo</string>
+    <string name="feature_profile_about">О приложении justDo</string>
+    <string name="feature_profile_about_body">Спокойное приложение для задач, которое работает без интернета. Создано на Jetpack Compose, Room, Hilt и Navigation 3.</string>
+    <string name="feature_profile_version">Версия %1$s</string>
+    <string name="feature_profile_name_title">Ваше имя</string>
+    <string name="feature_profile_name_label">Имя</string>
+    <string name="feature_profile_name_placeholder">Как к вам обращаться?</string>
+    <string name="feature_profile_save">Сохранить</string>
+    <string name="feature_profile_cancel">Отмена</string>
+    <string name="feature_profile_close">Закрыть</string>
+    <string name="feature_profile_notifications_off">Уведомления justDo выключены</string>
+    <string name="feature_profile_notifications_off_body">Включите их, чтобы получать напоминания и утреннюю сводку.</string>
+    <string name="feature_profile_open_settings">Открыть настройки</string>
+    <string name="feature_profile_photo_error">Не удалось использовать это изображение. Попробуйте другое.</string>
+</resources>

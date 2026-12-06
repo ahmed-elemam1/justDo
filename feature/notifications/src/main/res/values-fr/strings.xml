@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_notifications_title">Notifications</string>
+    <string name="feature_notifications_settings">Réglages des notifications</string>
+    <string name="feature_notifications_needs_attention">À traiter</string>
+    <string name="feature_notifications_coming_up_today">À venir · Aujourd’hui</string>
+    <string name="feature_notifications_coming_up_tomorrow">À venir · Demain</string>
+    <string name="feature_notifications_reminder_at">Rappel à %1$s</string>
+    <string name="feature_notifications_reminder_at_project">Rappel à %1$s · %2$s</string>
+    <string name="feature_notifications_was_due_at">Prévue à %1$s</string>
+    <string name="feature_notifications_was_due">Prévue %1$s</string>
+    <string name="feature_notifications_was_due_day_time">Prévue %1$s, %2$s</string>
+    <string name="feature_notifications_yesterday">hier</string>
+    <string name="feature_notifications_morning_summary">Résumé du matin</string>
+    <plurals name="feature_notifications_morning_summary_tasks">
+        <item quantity="one">%d tâche prévue</item>
+        <item quantity="many">%d tâches prévues</item>
+        <item quantity="other">%d tâches prévues</item>
+    </plurals>
+    <string name="feature_notifications_morning_summary_none">Rien de prévu pour l’instant</string>
+    <string name="feature_notifications_caught_up_title">Tu es à jour</string>
+    <string name="feature_notifications_caught_up_body">Rien en retard, aucun rappel à venir. Donne une heure et un rappel à une tâche et elle apparaîtra ici.</string>
+    <string name="feature_notifications_add_task">Ajouter une tâche</string>
+    <string name="feature_notifications_swipe_done">Terminée</string>
+    <string name="feature_notifications_swipe_tomorrow">Demain</string>
+    <string name="feature_notifications_swipe_turn_off">Désactiver</string>
+    <string name="feature_notifications_done_message">Marquée comme terminée</string>
+    <string name="feature_notifications_moved_message">Reportée à demain</string>
+    <string name="feature_notifications_reminder_off_message">Rappel désactivé</string>
+    <string name="feature_notifications_undo">Annuler</string>
+</resources>

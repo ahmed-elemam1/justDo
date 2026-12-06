@@ -1,0 +1,48 @@
+<resources>
+    <string name="core_notifications_channel_reminders">Task reminders</string>
+    <string name="core_notifications_channel_reminders_desc">A heads-up before a task is due</string>
+    <string name="core_notifications_channel_summary">Morning summary</string>
+    <string name="core_notifications_channel_summary_desc">Your day at a glance, every morning</string>
+
+    <!-- Reminder text, joined with " · ": "Due 3:00 PM · in 15 min", "Overdue · was due 11:00 AM" -->
+    <string name="core_notifications_due_at">Due %1$s</string>
+    <string name="core_notifications_due_tomorrow">Due tomorrow, %1$s</string>
+    <!-- %1$s: a short date ("Mon 23 Nov"), %2$s: a time -->
+    <string name="core_notifications_due_on">Due %1$s, %2$s</string>
+    <string name="core_notifications_due_now">Due now</string>
+    <plurals name="core_notifications_in_minutes">
+        <item quantity="one">in %d min</item>
+        <item quantity="other">in %d min</item>
+    </plurals>
+    <string name="core_notifications_overdue">Overdue</string>
+    <string name="core_notifications_was_due">was due %1$s</string>
+
+    <!-- Reminder buttons -->
+    <string name="core_notifications_done">Done</string>
+    <string name="core_notifications_snooze">Snooze 15 min</string>
+    <string name="core_notifications_tomorrow">Tomorrow</string>
+
+    <!-- After Done: "Marked done" / "Send the proposal · 6 of 8 today", with Undo -->
+    <string name="core_notifications_marked_done">Marked done</string>
+    <string name="core_notifications_done_today">%1$d of %2$d today</string>
+    <string name="core_notifications_undo">Undo</string>
+
+    <!-- Several reminders bundled together -->
+    <plurals name="core_notifications_reminders_count">
+        <item quantity="one">%d reminder</item>
+        <item quantity="other">%d reminders</item>
+    </plurals>
+
+    <!-- Morning summary: "Good morning, Ahmed" / "5 tasks today · first at 9:00 AM" -->
+    <string name="core_notifications_summary_title">Good morning</string>
+    <string name="core_notifications_summary_title_named">Good morning, %1$s</string>
+    <plurals name="core_notifications_summary_text">
+        <item quantity="one">%d task today</item>
+        <item quantity="other">%d tasks today</item>
+    </plurals>
+    <string name="core_notifications_first_at">first at %1$s</string>
+    <string name="core_notifications_summary_more">+%1$d more</string>
+    <string name="core_notifications_today">Today</string>
+    <string name="core_notifications_open_today">Open today</string>
+    <string name="core_notifications_add_task">Add task</string>
+</resources>

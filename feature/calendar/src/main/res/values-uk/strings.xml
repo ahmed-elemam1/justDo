@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_calendar_today">Сьогодні</string>
+    <string name="feature_calendar_search">Пошук завдань</string>
+    <string name="feature_calendar_new">Нове</string>
+    <string name="feature_calendar_done_today">Сьогодні виконано %1$d з %2$d</string>
+    <string name="feature_calendar_done_on_day">Виконано %1$d з %2$d</string>
+    <string name="feature_calendar_nothing_scheduled">Нічого не заплановано</string>
+    <string name="feature_calendar_morning">Ранок</string>
+    <string name="feature_calendar_afternoon">День</string>
+    <string name="feature_calendar_evening">Вечір</string>
+    <string name="feature_calendar_free_today">На сьогодні завдань немає</string>
+    <string name="feature_calendar_free_day">На %1$s завдань немає</string>
+    <string name="feature_calendar_free_body">Відпочиньте або заплануйте щось невелике на цей день.</string>
+    <string name="feature_calendar_add_task">Додати завдання</string>
+    <string name="feature_calendar_no_matches">Немає завдань за цим фільтром.</string>
+    <string name="feature_calendar_choose_month">%1$s, вибрати місяць або рік</string>
+    <string name="feature_calendar_previous_month">Попередній місяць</string>
+    <string name="feature_calendar_next_month">Наступний місяць</string>
+    <string name="feature_calendar_previous_month_named">Попередній місяць, %1$s</string>
+    <string name="feature_calendar_next_month_named">Наступний місяць, %1$s</string>
+    <string name="feature_calendar_previous_year">Попередній рік</string>
+    <string name="feature_calendar_next_year">Наступний рік</string>
+    <string name="feature_calendar_picker_choose_month">Виберіть місяць</string>
+    <string name="feature_calendar_picker_back_to_days">Назад до днів</string>
+    <string name="feature_calendar_close">Закрити</string>
+    <string name="feature_calendar_day_today">Сьогодні, %1$s</string>
+    <string name="feature_calendar_day_has_tasks">%1$s, є завдання</string>
+</resources>

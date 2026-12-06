@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_onboarding_skip">Пропустить</string>
+    <string name="feature_onboarding_next">Далее</string>
+    <string name="feature_onboarding_get_started">Начать</string>
+    <string name="feature_onboarding_back">Назад</string>
+    <string name="feature_onboarding_plan_title">Спланируйте день за минуту</string>
+    <string name="feature_onboarding_plan_body">Запишите, что у вас на уме, назначьте время, а justDo наведёт порядок в списке.</string>
+    <string name="feature_onboarding_projects_title">Объединяйте задачи в проекты</string>
+    <string name="feature_onboarding_projects_body">Работа, учёба, дом: держите всё по отдельности и сразу видите, на каком вы этапе.</string>
+    <string name="feature_onboarding_finish_title">Доводите до конца главное</string>
+    <string name="feature_onboarding_finish_body">Отмечайте выполненное, смотрите, как продвигается день, и получайте мягкое напоминание, пока ничего не упущено.</string>
+    <string name="feature_onboarding_language_title">Выберите язык</string>
+    <string name="feature_onboarding_language_body">Мы выбрали язык вашего телефона. Его можно сменить в любой момент в профиле.</string>
+    <string name="feature_onboarding_profile_title">Сделайте приложение своим</string>
+    <string name="feature_onboarding_profile_body">Добавьте картинку и скажите, как к вам обращаться. Это необязательно, и всё можно изменить позже в профиле.</string>
+    <string name="feature_onboarding_add_photo">Добавить фото</string>
+    <string name="feature_onboarding_add_photo_a11y">Добавить фото или аватар</string>
+    <string name="feature_onboarding_change_photo_a11y">Изменить картинку</string>
+    <string name="feature_onboarding_photo_hint">Из галереи или с камеры</string>
+    <string name="feature_onboarding_photo_change_hint">Нажмите, чтобы изменить</string>
+    <string name="feature_onboarding_pick_avatar">Или выберите аватар</string>
+    <string name="feature_onboarding_more_avatars">Другие аватары</string>
+    <string name="feature_onboarding_greeting_preview">Мы будем приветствовать вас так: %1$s</string>
+    <string name="feature_onboarding_name_label">Ваше имя</string>
+    <string name="feature_onboarding_name_placeholder">Например, Сара</string>
+    <string name="feature_onboarding_continue">Продолжить</string>
+    <string name="feature_onboarding_maybe_later">Может быть, позже</string>
+    <string name="feature_onboarding_step">Шаг %1$d из %2$d</string>
+    <string name="feature_onboarding_sample_walk">Прогулка 20 минут</string>
+    <string name="feature_onboarding_sample_morning">Утро</string>
+    <string name="feature_onboarding_sample_sketch">Набросать экран корзины</string>
+    <string name="feature_onboarding_sample_grocery">Приложение для покупок</string>
+    <string name="feature_onboarding_sample_plumber">Позвонить сантехнику</string>
+    <string name="feature_onboarding_sample_home">Дом</string>
+    <string name="feature_onboarding_sample_last_one">Последняя. Вы справитесь!</string>
+    <string name="feature_onboarding_sample_open">Открыть</string>
+    <string name="feature_onboarding_sample_chapter">Дочитать 4-ю главу</string>
+    <string name="feature_onboarding_sample_reading">Что почитать</string>
+    <string name="feature_onboarding_photo_error">Не удалось использовать это изображение. Попробуйте другое.</string>
+</resources>

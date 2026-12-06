@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_addtask_title">مهمة جديدة</string>
+    <string name="feature_addtask_close">إغلاق</string>
+    <string name="feature_addtask_task_label">المهمة</string>
+    <string name="feature_addtask_task_placeholder">ما الذي عليك فعله؟</string>
+    <string name="feature_addtask_title_error">اكتب عنوانًا للمهمة</string>
+    <string name="feature_addtask_category">التصنيف</string>
+    <string name="feature_addtask_project">المشروع</string>
+    <string name="feature_addtask_no_project">بلا مشروع</string>
+    <string name="feature_addtask_date">التاريخ</string>
+    <string name="feature_addtask_time">الوقت</string>
+    <string name="feature_addtask_no_time">أي وقت</string>
+    <string name="feature_addtask_today">اليوم</string>
+    <string name="feature_addtask_tomorrow">غدًا</string>
+    <string name="feature_addtask_remind_me">ذكّرني</string>
+    <string name="feature_addtask_remind_before">قبل الموعد بـ%1$s</string>
+    <string name="feature_addtask_remind_needs_time">حدّد وقتًا ليصلك تذكير</string>
+    <string name="feature_addtask_remind_off">بدون</string>
+    <plurals name="feature_addtask_minutes">
+        <item quantity="zero">%d دقيقة</item>
+        <item quantity="one">دقيقة</item>
+        <item quantity="two">دقيقتين</item>
+        <item quantity="few">%d دقائق</item>
+        <item quantity="many">%d دقيقة</item>
+        <item quantity="other">%d دقيقة</item>
+    </plurals>
+    <string name="feature_addtask_one_hour">ساعة</string>
+    <string name="feature_addtask_notes">ملاحظات</string>
+    <string name="feature_addtask_notes_placeholder">أضف تفاصيل (اختياري)</string>
+    <string name="feature_addtask_save">إضافة المهمة</string>
+    <string name="feature_addtask_ok">حسنًا</string>
+    <string name="feature_addtask_cancel">إلغاء</string>
+    <string name="feature_addtask_clear">مسح</string>
+    <string name="feature_addtask_pick_time">اختر وقتًا</string>
+    <string name="feature_addtask_edit_title">تعديل المهمة</string>
+    <string name="feature_addtask_save_changes">حفظ التغييرات</string>
+</resources>

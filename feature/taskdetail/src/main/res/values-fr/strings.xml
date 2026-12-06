@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_taskdetail_title">Tâche</string>
+    <string name="feature_taskdetail_edit">Modifier la tâche</string>
+    <string name="feature_taskdetail_more">Plus d’options</string>
+    <string name="feature_taskdetail_delete">Supprimer la tâche</string>
+    <string name="feature_taskdetail_delete_title">Supprimer « %1$s » ?</string>
+    <string name="feature_taskdetail_delete_body">Cette action est irréversible.</string>
+    <string name="feature_taskdetail_delete_confirm">Supprimer</string>
+    <string name="feature_taskdetail_cancel">Annuler</string>
+    <string name="feature_taskdetail_project">Projet</string>
+    <string name="feature_taskdetail_no_project">Aucun projet</string>
+    <string name="feature_taskdetail_due">Échéance</string>
+    <string name="feature_taskdetail_no_date">Sans date</string>
+    <string name="feature_taskdetail_reminder">Rappel</string>
+    <string name="feature_taskdetail_no_reminder">Aucun rappel</string>
+    <plurals name="feature_taskdetail_reminder_minutes">
+        <item quantity="one">%d min avant</item>
+        <item quantity="many">%d min avant</item>
+        <item quantity="other">%d min avant</item>
+    </plurals>
+    <string name="feature_taskdetail_reminder_hour">1 heure avant</string>
+    <string name="feature_taskdetail_added">Ajoutée</string>
+    <string name="feature_taskdetail_completed">Terminée</string>
+    <string name="feature_taskdetail_today">Aujourd’hui</string>
+    <string name="feature_taskdetail_tomorrow">Demain</string>
+    <string name="feature_taskdetail_yesterday">Hier</string>
+    <string name="feature_taskdetail_day_time">%1$s · %2$s</string>
+    <string name="feature_taskdetail_status">Statut</string>
+    <string name="feature_taskdetail_mark_done">Marquer comme terminée</string>
+    <string name="feature_taskdetail_mark_not_done">Marquer comme non terminée</string>
+    <string name="feature_taskdetail_not_found">Cette tâche n’existe plus.</string>
+</resources>

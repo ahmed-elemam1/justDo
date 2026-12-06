@@ -1,0 +1,34 @@
+<resources>
+    <string name="feature_calendar_today">Today</string>
+    <string name="feature_calendar_search">Search tasks</string>
+    <!-- Header button that opens the task sheet for the selected day, like Projects › New -->
+    <string name="feature_calendar_new">New</string>
+    <string name="feature_calendar_done_today">%1$d of %2$d done today</string>
+    <string name="feature_calendar_done_on_day">%1$d of %2$d done</string>
+    <string name="feature_calendar_nothing_scheduled">Nothing scheduled</string>
+
+    <string name="feature_calendar_morning">Morning</string>
+    <string name="feature_calendar_afternoon">Afternoon</string>
+    <string name="feature_calendar_evening">Evening</string>
+
+    <string name="feature_calendar_free_today">Nothing due today</string>
+    <string name="feature_calendar_free_day">Nothing due on %1$s</string>
+    <string name="feature_calendar_free_body">Enjoy the free time, or plan something small for the day.</string>
+    <string name="feature_calendar_add_task">Add a task</string>
+    <string name="feature_calendar_no_matches">No tasks match this filter.</string>
+
+    <!-- Month navigation -->
+    <string name="feature_calendar_choose_month">%1$s, choose a month or year</string>
+    <string name="feature_calendar_previous_month">Previous month</string>
+    <string name="feature_calendar_next_month">Next month</string>
+    <string name="feature_calendar_previous_month_named">Previous month, %1$s</string>
+    <string name="feature_calendar_next_month_named">Next month, %1$s</string>
+    <string name="feature_calendar_previous_year">Previous year</string>
+    <string name="feature_calendar_next_year">Next year</string>
+    <string name="feature_calendar_picker_choose_month">Choose a month</string>
+    <string name="feature_calendar_picker_back_to_days">Back to days</string>
+    <string name="feature_calendar_close">Close</string>
+    <!-- TalkBack, on a day in the month picker: "Today, Wednesday 18 November" / "…, has tasks" -->
+    <string name="feature_calendar_day_today">Today, %1$s</string>
+    <string name="feature_calendar_day_has_tasks">%1$s, has tasks</string>
+</resources>

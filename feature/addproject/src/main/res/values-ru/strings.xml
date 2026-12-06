@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_addproject_title">Новый проект</string>
+    <string name="feature_addproject_name">Название проекта</string>
+    <string name="feature_addproject_name_placeholder">Например, редизайн приложения для покупок</string>
+    <string name="feature_addproject_name_error">Дайте проекту название</string>
+    <string name="feature_addproject_description">Описание</string>
+    <string name="feature_addproject_description_placeholder">О чём этот проект? (необязательно)</string>
+    <string name="feature_addproject_colour">Цвет</string>
+    <string name="feature_addproject_icon">Значок</string>
+    <string name="feature_addproject_start">Дата начала</string>
+    <string name="feature_addproject_end">Дата окончания</string>
+    <string name="feature_addproject_no_end">Без даты окончания</string>
+    <string name="feature_addproject_create">Создать проект</string>
+    <string name="feature_addproject_ok">ОК</string>
+    <string name="feature_addproject_cancel">Отмена</string>
+    <string name="feature_addproject_clear">Очистить</string>
+</resources>

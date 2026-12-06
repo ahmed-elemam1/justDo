@@ -1,0 +1,24 @@
+<resources>
+    <string name="feature_home_today">Today</string>
+    <string name="feature_home_view_tasks">View tasks</string>
+    <string name="feature_home_in_progress">In progress</string>
+    <string name="feature_home_projects">Projects</string>
+    <string name="feature_home_see_all">See all</string>
+    <string name="feature_home_notifications">Notifications</string>
+    <string name="feature_home_open_profile">Open profile</string>
+    <string name="feature_home_notifications_attention">Notifications, something needs attention</string>
+    <string name="feature_home_focus_all_done">All done. Enjoy the rest of your day.</string>
+    <string name="feature_home_focus_nothing_due">Nothing due today.</string>
+    <plurals name="feature_home_focus_remaining">
+        <item quantity="one">One more and the day is yours.</item>
+        <item quantity="other">%d more to go. You\'ve got this.</item>
+    </plurals>
+    <string name="feature_home_progress_count">%1$d of %2$d</string>
+    <string name="feature_home_left">%1$d left</string>
+    <string name="feature_home_due">Due %1$s</string>
+    <string name="feature_home_no_due">No due date</string>
+    <string name="feature_home_empty_title">Your day is wide open</string>
+    <string name="feature_home_empty_body">Add your first task, or start a project to keep related tasks together.</string>
+    <string name="feature_home_empty_add_task">Add your first task</string>
+    <string name="feature_home_empty_add_project">Start a project</string>
+</resources>

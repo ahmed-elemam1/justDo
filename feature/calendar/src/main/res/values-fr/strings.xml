@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_calendar_today">Aujourd’hui</string>
+    <string name="feature_calendar_search">Rechercher des tâches</string>
+    <string name="feature_calendar_new">Nouvelle</string>
+    <string name="feature_calendar_done_today">%1$d sur %2$d terminées aujourd’hui</string>
+    <string name="feature_calendar_done_on_day">%1$d sur %2$d terminées</string>
+    <string name="feature_calendar_nothing_scheduled">Rien de prévu</string>
+    <string name="feature_calendar_morning">Matin</string>
+    <string name="feature_calendar_afternoon">Après-midi</string>
+    <string name="feature_calendar_evening">Soir</string>
+    <string name="feature_calendar_free_today">Rien de prévu aujourd’hui</string>
+    <string name="feature_calendar_free_day">Rien de prévu %1$s</string>
+    <string name="feature_calendar_free_body">Profite de ce temps libre, ou prévois une petite chose pour ce jour-là.</string>
+    <string name="feature_calendar_add_task">Ajouter une tâche</string>
+    <string name="feature_calendar_no_matches">Aucune tâche ne correspond à ce filtre.</string>
+    <string name="feature_calendar_choose_month">%1$s, choisir un mois ou une année</string>
+    <string name="feature_calendar_previous_month">Mois précédent</string>
+    <string name="feature_calendar_next_month">Mois suivant</string>
+    <string name="feature_calendar_previous_month_named">Mois précédent, %1$s</string>
+    <string name="feature_calendar_next_month_named">Mois suivant, %1$s</string>
+    <string name="feature_calendar_previous_year">Année précédente</string>
+    <string name="feature_calendar_next_year">Année suivante</string>
+    <string name="feature_calendar_picker_choose_month">Choisis un mois</string>
+    <string name="feature_calendar_picker_back_to_days">Retour aux jours</string>
+    <string name="feature_calendar_close">Fermer</string>
+    <string name="feature_calendar_day_today">Aujourd’hui, %1$s</string>
+    <string name="feature_calendar_day_has_tasks">%1$s, avec des tâches</string>
+</resources>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_calendar_today">Hoy</string>
+    <string name="feature_calendar_search">Buscar tareas</string>
+    <string name="feature_calendar_new">Nueva</string>
+    <string name="feature_calendar_done_today">%1$d de %2$d hechas hoy</string>
+    <string name="feature_calendar_done_on_day">%1$d de %2$d hechas</string>
+    <string name="feature_calendar_nothing_scheduled">Nada programado</string>
+    <string name="feature_calendar_morning">Mañana</string>
+    <string name="feature_calendar_afternoon">Tarde</string>
+    <string name="feature_calendar_evening">Noche</string>
+    <string name="feature_calendar_free_today">Nada para hoy</string>
+    <string name="feature_calendar_free_day">Nada para el %1$s</string>
+    <string name="feature_calendar_free_body">Disfruta del tiempo libre o planea algo pequeño para ese día.</string>
+    <string name="feature_calendar_add_task">Añadir una tarea</string>
+    <string name="feature_calendar_no_matches">Ninguna tarea coincide con este filtro.</string>
+    <string name="feature_calendar_choose_month">%1$s, elegir mes o año</string>
+    <string name="feature_calendar_previous_month">Mes anterior</string>
+    <string name="feature_calendar_next_month">Mes siguiente</string>
+    <string name="feature_calendar_previous_month_named">Mes anterior, %1$s</string>
+    <string name="feature_calendar_next_month_named">Mes siguiente, %1$s</string>
+    <string name="feature_calendar_previous_year">Año anterior</string>
+    <string name="feature_calendar_next_year">Año siguiente</string>
+    <string name="feature_calendar_picker_choose_month">Elige un mes</string>
+    <string name="feature_calendar_picker_back_to_days">Volver a los días</string>
+    <string name="feature_calendar_close">Cerrar</string>
+    <string name="feature_calendar_day_today">Hoy, %1$s</string>
+    <string name="feature_calendar_day_has_tasks">%1$s, con tareas</string>
+</resources>

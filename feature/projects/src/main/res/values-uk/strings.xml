@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_projects_title">Проєкти</string>
+    <string name="feature_projects_summary">Активних: %1$d · %2$s</string>
+    <string name="feature_projects_search">Пошук</string>
+    <string name="feature_projects_new">Новий</string>
+    <string name="feature_projects_filter_active">Активні</string>
+    <string name="feature_projects_filter_completed">Завершені</string>
+    <string name="feature_projects_filter_archived">В архіві</string>
+    <string name="feature_projects_tile_left">%1$s · лишилося %2$d</string>
+    <string name="feature_projects_tile_all_done">%1$s · усе виконано</string>
+    <string name="feature_projects_tile_empty">Завдань поки немає</string>
+    <string name="feature_projects_due_soon">Скоро термін</string>
+    <plurals name="feature_projects_days_left">
+        <item quantity="one">Лишився %d день</item>
+        <item quantity="few">Лишилося %d дні</item>
+        <item quantity="many">Лишилося %d днів</item>
+        <item quantity="other">Лишилося %d дня</item>
+    </plurals>
+    <string name="feature_projects_ends_today">Завершується сьогодні</string>
+    <plurals name="feature_projects_ended_ago">
+        <item quantity="one">Завершено %d день тому</item>
+        <item quantity="few">Завершено %d дні тому</item>
+        <item quantity="many">Завершено %d днів тому</item>
+        <item quantity="other">Завершено %d дня тому</item>
+    </plurals>
+    <string name="feature_projects_progress_count">Завдання: %1$d з %2$d</string>
+    <string name="feature_projects_ends_on">До %1$s</string>
+    <string name="feature_projects_empty_active_title">Немає активних проєктів</string>
+    <string name="feature_projects_empty_active_body">Почніть проєкт, щоб тримати пов’язані завдання разом.</string>
+    <string name="feature_projects_empty_completed_title">Завершених поки немає</string>
+    <string name="feature_projects_empty_completed_body">Виконайте всі завдання проєкту, і він з’явиться тут.</string>
+    <string name="feature_projects_empty_archived_title">Архів порожній</string>
+    <string name="feature_projects_empty_archived_body">Надішліть проєкт до архіву з його сторінки, щоб прибрати його, нічого не втративши.</string>
+    <string name="feature_projects_new_project">Новий проєкт</string>
+</resources>

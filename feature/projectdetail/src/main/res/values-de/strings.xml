@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_projectdetail_title">Projekt</string>
+    <string name="feature_projectdetail_more">Weitere Optionen</string>
+    <string name="feature_projectdetail_archive">Projekt archivieren</string>
+    <string name="feature_projectdetail_unarchive">Aus dem Archiv holen</string>
+    <string name="feature_projectdetail_delete">Projekt löschen</string>
+    <string name="feature_projectdetail_delete_title">„%1$s“ löschen?</string>
+    <plurals name="feature_projectdetail_delete_body">
+        <item quantity="one">Dabei wird auch seine Aufgabe gelöscht. Das lässt sich nicht rückgängig machen.</item>
+        <item quantity="other">Dabei werden auch seine %d Aufgaben gelöscht. Das lässt sich nicht rückgängig machen.</item>
+    </plurals>
+    <string name="feature_projectdetail_delete_body_empty">Das lässt sich nicht rückgängig machen.</string>
+    <string name="feature_projectdetail_delete_confirm">Löschen</string>
+    <string name="feature_projectdetail_cancel">Abbrechen</string>
+    <string name="feature_projectdetail_status_active">Aktiv</string>
+    <string name="feature_projectdetail_status_completed">Abgeschlossen</string>
+    <string name="feature_projectdetail_status_archived">Archiviert</string>
+    <string name="feature_projectdetail_stat_tasks">Aufgaben</string>
+    <string name="feature_projectdetail_stat_done">Erledigt</string>
+    <string name="feature_projectdetail_stat_left">Offen</string>
+    <string name="feature_projectdetail_range">%1$s – %2$s</string>
+    <string name="feature_projectdetail_started">Begonnen am %1$s</string>
+    <string name="feature_projectdetail_section_open">Offen</string>
+    <string name="feature_projectdetail_section_done">Erledigt</string>
+    <string name="feature_projectdetail_today">Heute</string>
+    <string name="feature_projectdetail_tomorrow">Morgen</string>
+    <string name="feature_projectdetail_yesterday">Gestern</string>
+    <string name="feature_projectdetail_no_date">Kein Datum</string>
+    <string name="feature_projectdetail_empty_title">Noch keine Aufgaben</string>
+    <string name="feature_projectdetail_empty_body">Füg die erste Aufgabe hinzu, dann erscheint sie hier.</string>
+    <string name="feature_projectdetail_add_task">Aufgabe hinzufügen</string>
+    <string name="feature_projectdetail_add_task_to_project">Aufgabe zu diesem Projekt hinzufügen</string>
+    <string name="feature_projectdetail_no_matches">Keine Aufgaben für diesen Filter.</string>
+    <string name="feature_projectdetail_not_found">Dieses Projekt gibt es nicht mehr.</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_addproject_title">Новий проєкт</string>
+    <string name="feature_addproject_name">Назва проєкту</string>
+    <string name="feature_addproject_name_placeholder">Наприклад, редизайн застосунку для покупок</string>
+    <string name="feature_addproject_name_error">Дайте проєкту назву</string>
+    <string name="feature_addproject_description">Опис</string>
+    <string name="feature_addproject_description_placeholder">Про що цей проєкт? (необов’язково)</string>
+    <string name="feature_addproject_colour">Колір</string>
+    <string name="feature_addproject_icon">Значок</string>
+    <string name="feature_addproject_start">Дата початку</string>
+    <string name="feature_addproject_end">Дата завершення</string>
+    <string name="feature_addproject_no_end">Без дати завершення</string>
+    <string name="feature_addproject_create">Створити проєкт</string>
+    <string name="feature_addproject_ok">OK</string>
+    <string name="feature_addproject_cancel">Скасувати</string>
+    <string name="feature_addproject_clear">Очистити</string>
+</resources>

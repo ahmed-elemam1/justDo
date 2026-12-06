@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="core_designsystem_back">Назад</string>
+    <string name="core_designsystem_create">Создать</string>
+    <string name="core_designsystem_today">Сегодня</string>
+    <plurals name="core_designsystem_focus_of_total">
+        <item quantity="one">из %d задачи выполнено</item>
+        <item quantity="few">из %d задач выполнено</item>
+        <item quantity="many">из %d задач выполнено</item>
+        <item quantity="other">из %d задач выполнено</item>
+    </plurals>
+    <plurals name="core_designsystem_focus_done_a11y">
+        <item quantity="one">Выполнено %1$d из %2$d задачи</item>
+        <item quantity="few">Выполнено %1$d из %2$d задач</item>
+        <item quantity="many">Выполнено %1$d из %2$d задач</item>
+        <item quantity="other">Выполнено %1$d из %2$d задач</item>
+    </plurals>
+    <string name="core_designsystem_mark_done">Отметить «%1$s» как выполненную</string>
+    <string name="core_designsystem_mark_not_done">Снять отметку с «%1$s»</string>
+</resources>

@@ -1,0 +1,47 @@
+<resources>
+    <string name="feature_onboarding_wordmark" translatable="false">justDo</string>
+    <string name="feature_onboarding_skip">Skip</string>
+    <string name="feature_onboarding_next">Next</string>
+    <string name="feature_onboarding_get_started">Get started</string>
+    <string name="feature_onboarding_back">Back</string>
+
+    <string name="feature_onboarding_plan_title">Plan your day in a minute</string>
+    <string name="feature_onboarding_plan_body">Write down what\'s on your mind, give it a time, and justDo keeps the list tidy for you.</string>
+    <string name="feature_onboarding_projects_title">Group tasks into projects</string>
+    <string name="feature_onboarding_projects_body">Work, study, home: keep each one separate and see how far along it is at a glance.</string>
+    <string name="feature_onboarding_finish_title">Finish what matters</string>
+    <string name="feature_onboarding_finish_body">Tick tasks off, watch the day fill up, and get a gentle reminder before anything slips.</string>
+
+    <string name="feature_onboarding_language_title">Choose your language</string>
+    <string name="feature_onboarding_language_body">We picked your phone\'s language. You can change it any time in Profile.</string>
+
+    <string name="feature_onboarding_profile_title">Make it yours</string>
+    <string name="feature_onboarding_profile_body">Add a picture and tell us what to call you. Both are optional, and you can change them later in Profile.</string>
+    <string name="feature_onboarding_add_photo">Add photo</string>
+    <string name="feature_onboarding_add_photo_a11y">Add a photo or an avatar</string>
+    <string name="feature_onboarding_change_photo_a11y">Change your picture</string>
+    <string name="feature_onboarding_photo_hint">From your gallery or camera</string>
+    <string name="feature_onboarding_photo_change_hint">Tap to change</string>
+    <string name="feature_onboarding_pick_avatar">Or pick an avatar</string>
+    <string name="feature_onboarding_more_avatars">More avatars</string>
+    <!-- %1$s is the greeting itself, shown in bold: "Good evening, Ahmed" -->
+    <string name="feature_onboarding_greeting_preview">We\'ll greet you: %1$s</string>
+    <string name="feature_onboarding_name_label">Your name</string>
+    <string name="feature_onboarding_name_placeholder">e.g. Sara</string>
+    <string name="feature_onboarding_continue">Continue</string>
+    <string name="feature_onboarding_maybe_later">Maybe later</string>
+    <string name="feature_onboarding_step">Step %1$d of %2$d</string>
+    <!-- Sample tasks and projects in the intro illustrations -->
+    <string name="feature_onboarding_sample_walk">20-minute walk</string>
+    <string name="feature_onboarding_sample_morning">Morning</string>
+    <string name="feature_onboarding_sample_sketch">Sketch the cart screen</string>
+    <string name="feature_onboarding_sample_grocery">Grocery app</string>
+    <string name="feature_onboarding_sample_plumber">Call the plumber</string>
+    <string name="feature_onboarding_sample_home">Home</string>
+    <string name="feature_onboarding_sample_last_one">Last one. You\'ve got this.</string>
+    <string name="feature_onboarding_sample_open">Open</string>
+    <string name="feature_onboarding_sample_chapter">Finish chapter 4</string>
+    <string name="feature_onboarding_sample_reading">Reading list</string>
+
+    <string name="feature_onboarding_photo_error">Couldn\'t use that image. Try another one.</string>
+</resources>

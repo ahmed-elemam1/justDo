@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_addtask_title">Nueva tarea</string>
+    <string name="feature_addtask_close">Cerrar</string>
+    <string name="feature_addtask_task_label">Tarea</string>
+    <string name="feature_addtask_task_placeholder">¿Qué tienes que hacer?</string>
+    <string name="feature_addtask_title_error">Ponle un título a tu tarea</string>
+    <string name="feature_addtask_category">Categoría</string>
+    <string name="feature_addtask_project">Proyecto</string>
+    <string name="feature_addtask_no_project">Sin proyecto</string>
+    <string name="feature_addtask_date">Fecha</string>
+    <string name="feature_addtask_time">Hora</string>
+    <string name="feature_addtask_no_time">A cualquier hora</string>
+    <string name="feature_addtask_today">Hoy</string>
+    <string name="feature_addtask_tomorrow">Mañana</string>
+    <string name="feature_addtask_remind_me">Recordármelo</string>
+    <string name="feature_addtask_remind_before">%1$s antes</string>
+    <string name="feature_addtask_remind_needs_time">Elige una hora para recibir un recordatorio</string>
+    <string name="feature_addtask_remind_off">No</string>
+    <plurals name="feature_addtask_minutes">
+        <item quantity="one">%d min</item>
+        <item quantity="many">%d min</item>
+        <item quantity="other">%d min</item>
+    </plurals>
+    <string name="feature_addtask_one_hour">1 hora</string>
+    <string name="feature_addtask_notes">Notas</string>
+    <string name="feature_addtask_notes_placeholder">Añade detalles (opcional)</string>
+    <string name="feature_addtask_save">Añadir tarea</string>
+    <string name="feature_addtask_ok">Aceptar</string>
+    <string name="feature_addtask_cancel">Cancelar</string>
+    <string name="feature_addtask_clear">Borrar</string>
+    <string name="feature_addtask_pick_time">Elige una hora</string>
+    <string name="feature_addtask_edit_title">Editar tarea</string>
+    <string name="feature_addtask_save_changes">Guardar cambios</string>
+</resources>

@@ -1,0 +1,33 @@
+<resources>
+    <string name="feature_taskdetail_title">Task</string>
+    <string name="feature_taskdetail_edit">Edit task</string>
+    <string name="feature_taskdetail_more">More options</string>
+    <string name="feature_taskdetail_delete">Delete task</string>
+    <string name="feature_taskdetail_delete_title">Delete “%1$s”?</string>
+    <string name="feature_taskdetail_delete_body">This can\'t be undone.</string>
+    <string name="feature_taskdetail_delete_confirm">Delete</string>
+    <string name="feature_taskdetail_cancel">Cancel</string>
+
+    <string name="feature_taskdetail_project">Project</string>
+    <string name="feature_taskdetail_no_project">No project</string>
+    <string name="feature_taskdetail_due">Due</string>
+    <string name="feature_taskdetail_no_date">No date</string>
+    <string name="feature_taskdetail_reminder">Reminder</string>
+    <string name="feature_taskdetail_no_reminder">No reminder</string>
+    <plurals name="feature_taskdetail_reminder_minutes">
+        <item quantity="one">%d min before</item>
+        <item quantity="other">%d min before</item>
+    </plurals>
+    <string name="feature_taskdetail_reminder_hour">1 hour before</string>
+    <string name="feature_taskdetail_added">Added</string>
+    <string name="feature_taskdetail_completed">Completed</string>
+    <string name="feature_taskdetail_today">Today</string>
+    <string name="feature_taskdetail_tomorrow">Tomorrow</string>
+    <string name="feature_taskdetail_yesterday">Yesterday</string>
+    <string name="feature_taskdetail_day_time">%1$s · %2$s</string>
+
+    <string name="feature_taskdetail_status">Status</string>
+    <string name="feature_taskdetail_mark_done">Mark as done</string>
+    <string name="feature_taskdetail_mark_not_done">Mark as not done</string>
+    <string name="feature_taskdetail_not_found">This task no longer exists.</string>
+</resources>

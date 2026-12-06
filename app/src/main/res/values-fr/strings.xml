@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_home">Accueil</string>
+    <string name="nav_tasks">Tâches</string>
+    <string name="nav_projects">Projets</string>
+    <string name="nav_profile">Profil</string>
+    <string name="nav_create">Créer une tâche ou un projet</string>
+    <string name="create_title">Créer</string>
+    <string name="create_subtitle">Que veux-tu ajouter ?</string>
+    <string name="create_close">Fermer</string>
+    <string name="create_new_task">Nouvelle tâche</string>
+    <string name="create_new_task_body">Une chose à faire, avec une date et un rappel</string>
+    <string name="create_new_project">Nouveau projet</string>
+    <string name="create_new_project_body">Regroupe les tâches liées et suis leur avancement</string>
+    <string name="task_added">Tâche ajoutée</string>
+    <string name="task_added_undo">Annuler</string>
+    <string name="task_added_today">Aujourd’hui</string>
+    <string name="task_added_tomorrow">Demain</string>
+    <string name="task_added_detail">%1$s · %2$s</string>
+    <string name="task_added_when_with_time">%1$s, %2$s</string>
+</resources>

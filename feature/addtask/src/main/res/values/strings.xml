@@ -1,0 +1,33 @@
+<resources>
+    <string name="feature_addtask_title">New task</string>
+    <string name="feature_addtask_close">Close</string>
+    <string name="feature_addtask_task_label">Task</string>
+    <string name="feature_addtask_task_placeholder">What do you need to do?</string>
+    <string name="feature_addtask_title_error">Give your task a title</string>
+    <string name="feature_addtask_category">Category</string>
+    <string name="feature_addtask_project">Project</string>
+    <string name="feature_addtask_no_project">No project</string>
+    <string name="feature_addtask_date">Date</string>
+    <string name="feature_addtask_time">Time</string>
+    <string name="feature_addtask_no_time">Any time</string>
+    <string name="feature_addtask_today">Today</string>
+    <string name="feature_addtask_tomorrow">Tomorrow</string>
+    <string name="feature_addtask_remind_me">Remind me</string>
+    <string name="feature_addtask_remind_before">%1$s before</string>
+    <string name="feature_addtask_remind_needs_time">Set a time to get a reminder</string>
+    <string name="feature_addtask_remind_off">Off</string>
+    <plurals name="feature_addtask_minutes">
+        <item quantity="one">%d min</item>
+        <item quantity="other">%d min</item>
+    </plurals>
+    <string name="feature_addtask_one_hour">1 hour</string>
+    <string name="feature_addtask_notes">Notes</string>
+    <string name="feature_addtask_notes_placeholder">Add details (optional)</string>
+    <string name="feature_addtask_save">Add task</string>
+    <string name="feature_addtask_ok">OK</string>
+    <string name="feature_addtask_cancel">Cancel</string>
+    <string name="feature_addtask_clear">Clear</string>
+    <string name="feature_addtask_pick_time">Pick a time</string>
+    <string name="feature_addtask_edit_title">Edit task</string>
+    <string name="feature_addtask_save_changes">Save changes</string>
+</resources>

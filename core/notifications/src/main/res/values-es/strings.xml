@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="core_notifications_channel_reminders">Recordatorios de tareas</string>
+    <string name="core_notifications_channel_reminders_desc">Un aviso antes de que venza una tarea</string>
+    <string name="core_notifications_channel_summary">Resumen de la mañana</string>
+    <string name="core_notifications_channel_summary_desc">Tu día de un vistazo, cada mañana</string>
+    <string name="core_notifications_summary_title">Buenos días</string>
+    <string name="core_notifications_summary_title_named">Buenos días, %1$s</string>
+    <string name="core_notifications_summary_more">+%1$d más</string>
+    <string name="core_notifications_due_at">Para las %1$s</string>
+    <string name="core_notifications_due_tomorrow">Para mañana a las %1$s</string>
+    <string name="core_notifications_due_on">Para el %1$s a las %2$s</string>
+    <string name="core_notifications_due_now">Es ahora</string>
+    <plurals name="core_notifications_in_minutes">
+        <item quantity="one">en %d min</item>
+        <item quantity="many">en %d min</item>
+        <item quantity="other">en %d min</item>
+    </plurals>
+    <string name="core_notifications_overdue">Atrasada</string>
+    <string name="core_notifications_was_due">era para las %1$s</string>
+    <string name="core_notifications_done">Hecha</string>
+    <string name="core_notifications_snooze">En 15 min</string>
+    <string name="core_notifications_tomorrow">Mañana</string>
+    <string name="core_notifications_marked_done">Hecha</string>
+    <string name="core_notifications_done_today">%1$d de %2$d hoy</string>
+    <string name="core_notifications_undo">Deshacer</string>
+    <plurals name="core_notifications_reminders_count">
+        <item quantity="one">%d recordatorio</item>
+        <item quantity="many">%d recordatorios</item>
+        <item quantity="other">%d recordatorios</item>
+    </plurals>
+    <plurals name="core_notifications_summary_text">
+        <item quantity="one">%d tarea hoy</item>
+        <item quantity="many">%d tareas hoy</item>
+        <item quantity="other">%d tareas hoy</item>
+    </plurals>
+    <string name="core_notifications_first_at">la primera a las %1$s</string>
+    <string name="core_notifications_today">Hoy</string>
+    <string name="core_notifications_open_today">Ver hoy</string>
+    <string name="core_notifications_add_task">Añadir tarea</string>
+</resources>

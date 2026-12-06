@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="core_designsystem_back">رجوع</string>
+    <string name="core_designsystem_create">إنشاء</string>
+    <string name="core_designsystem_today">اليوم</string>
+    <plurals name="core_designsystem_focus_of_total">
+        <item quantity="zero">من أصل %d مهام منجزة</item>
+        <item quantity="one">من أصل مهمة واحدة منجزة</item>
+        <item quantity="two">من أصل مهمتين منجزتين</item>
+        <item quantity="few">من أصل %d مهام منجزة</item>
+        <item quantity="many">من أصل %d مهمة منجزة</item>
+        <item quantity="other">من أصل %d مهمة منجزة</item>
+    </plurals>
+    <plurals name="core_designsystem_focus_done_a11y">
+        <item quantity="zero">%1$d من أصل %2$d مهام منجزة</item>
+        <item quantity="one">%1$d من أصل مهمة واحدة منجزة</item>
+        <item quantity="two">%1$d من أصل مهمتين منجزتين</item>
+        <item quantity="few">%1$d من أصل %2$d مهام منجزة</item>
+        <item quantity="many">%1$d من أصل %2$d مهمة منجزة</item>
+        <item quantity="other">%1$d من أصل %2$d مهمة منجزة</item>
+    </plurals>
+    <string name="core_designsystem_mark_done">تحديد «%1$s» كمنجزة</string>
+    <string name="core_designsystem_mark_not_done">إلغاء إنجاز «%1$s»</string>
+</resources>

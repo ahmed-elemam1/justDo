@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="core_notifications_channel_reminders">Нагадування про завдання</string>
+    <string name="core_notifications_channel_reminders_desc">Сповіщення незадовго до терміну завдання</string>
+    <string name="core_notifications_channel_summary">Ранкове зведення</string>
+    <string name="core_notifications_channel_summary_desc">Ваш день одним поглядом, щоранку</string>
+    <string name="core_notifications_summary_title">Доброго ранку</string>
+    <string name="core_notifications_summary_title_named">Доброго ранку, %1$s</string>
+    <string name="core_notifications_summary_more">і ще %1$d</string>
+    <string name="core_notifications_due_at">Термін о %1$s</string>
+    <string name="core_notifications_due_tomorrow">Термін завтра о %1$s</string>
+    <string name="core_notifications_due_on">Термін %1$s о %2$s</string>
+    <string name="core_notifications_due_now">Термін зараз</string>
+    <plurals name="core_notifications_in_minutes">
+        <item quantity="one">за %d хв</item>
+        <item quantity="few">за %d хв</item>
+        <item quantity="many">за %d хв</item>
+        <item quantity="other">за %d хв</item>
+    </plurals>
+    <string name="core_notifications_overdue">Прострочено</string>
+    <string name="core_notifications_was_due">термін був о %1$s</string>
+    <string name="core_notifications_done">Готово</string>
+    <string name="core_notifications_snooze">За 15 хв</string>
+    <string name="core_notifications_tomorrow">Завтра</string>
+    <string name="core_notifications_marked_done">Виконано</string>
+    <string name="core_notifications_done_today">%1$d з %2$d сьогодні</string>
+    <string name="core_notifications_undo">Скасувати</string>
+    <plurals name="core_notifications_reminders_count">
+        <item quantity="one">%d нагадування</item>
+        <item quantity="few">%d нагадування</item>
+        <item quantity="many">%d нагадувань</item>
+        <item quantity="other">%d нагадування</item>
+    </plurals>
+    <plurals name="core_notifications_summary_text">
+        <item quantity="one">%d завдання на сьогодні</item>
+        <item quantity="few">%d завдання на сьогодні</item>
+        <item quantity="many">%d завдань на сьогодні</item>
+        <item quantity="other">%d завдання на сьогодні</item>
+    </plurals>
+    <string name="core_notifications_first_at">перше о %1$s</string>
+    <string name="core_notifications_today">Сьогодні</string>
+    <string name="core_notifications_open_today">Відкрити сьогодні</string>
+    <string name="core_notifications_add_task">Додати завдання</string>
+</resources>

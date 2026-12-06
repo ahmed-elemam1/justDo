@@ -1,0 +1,29 @@
+<resources>
+    <string name="feature_notifications_title">Notifications</string>
+    <string name="feature_notifications_settings">Notification settings</string>
+    <string name="feature_notifications_needs_attention">Needs attention</string>
+    <string name="feature_notifications_coming_up_today">Coming up · Today</string>
+    <string name="feature_notifications_coming_up_tomorrow">Coming up · Tomorrow</string>
+    <string name="feature_notifications_reminder_at">Reminder at %1$s</string>
+    <string name="feature_notifications_reminder_at_project">Reminder at %1$s · %2$s</string>
+    <string name="feature_notifications_was_due_at">Was due at %1$s</string>
+    <string name="feature_notifications_was_due">Was due %1$s</string>
+    <string name="feature_notifications_was_due_day_time">Was due %1$s, %2$s</string>
+    <string name="feature_notifications_yesterday">yesterday</string>
+    <string name="feature_notifications_morning_summary">Morning summary</string>
+    <plurals name="feature_notifications_morning_summary_tasks">
+        <item quantity="one">%d task due</item>
+        <item quantity="other">%d tasks due</item>
+    </plurals>
+    <string name="feature_notifications_morning_summary_none">Nothing due yet</string>
+    <string name="feature_notifications_caught_up_title">You\'re all caught up</string>
+    <string name="feature_notifications_caught_up_body">Nothing overdue, and no reminders coming up. Set a time and a reminder on a task and it will show here.</string>
+    <string name="feature_notifications_add_task">Add a task</string>
+    <string name="feature_notifications_swipe_done">Done</string>
+    <string name="feature_notifications_swipe_tomorrow">Tomorrow</string>
+    <string name="feature_notifications_swipe_turn_off">Turn off</string>
+    <string name="feature_notifications_done_message">Marked as done</string>
+    <string name="feature_notifications_moved_message">Moved to tomorrow</string>
+    <string name="feature_notifications_reminder_off_message">Reminder turned off</string>
+    <string name="feature_notifications_undo">Undo</string>
+</resources>

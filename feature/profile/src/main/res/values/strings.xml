@@ -1,0 +1,48 @@
+<resources>
+    <string name="feature_profile_title">Profile</string>
+    <string name="feature_profile_add_name">Add your name</string>
+    <string name="feature_profile_caption">Your planning at a glance</string>
+    <string name="feature_profile_edit">Edit</string>
+    <string name="feature_profile_stat_done">Tasks done</string>
+    <string name="feature_profile_stat_streak">Streak</string>
+    <plurals name="feature_profile_streak_days">
+        <item quantity="one">%d day</item>
+        <item quantity="other">%d days</item>
+    </plurals>
+    <string name="feature_profile_stat_projects">Projects</string>
+
+    <string name="feature_profile_appearance">Appearance</string>
+    <string name="feature_profile_theme_system">System</string>
+    <string name="feature_profile_theme_light">Light</string>
+    <string name="feature_profile_theme_dark">Dark</string>
+
+    <string name="feature_profile_notifications">Notifications</string>
+    <string name="feature_profile_reminders">Task reminders</string>
+    <string name="feature_profile_reminders_body">15 minutes before by default</string>
+    <string name="feature_profile_morning">Morning summary</string>
+    <string name="feature_profile_morning_body">Every day at %1$s</string>
+
+    <string name="feature_profile_general">General</string>
+    <string name="feature_profile_week_start">Week starts on</string>
+    <string name="feature_profile_language">Language</string>
+    <string name="feature_profile_language_phone_value">Phone (%1$s)</string>
+    <string name="feature_profile_language_phone">Phone language</string>
+    <string name="feature_profile_language_phone_unsupported">Not available yet, so %1$s</string>
+    <string name="feature_profile_language_note">justDo follows your phone\'s language unless you pick one here.</string>
+    <string name="feature_profile_language_available">Available in justDo</string>
+    <string name="feature_profile_about">About justDo</string>
+    <string name="feature_profile_about_body">A calm, offline-first to-do app. Built with Jetpack Compose, Room, Hilt and Navigation 3.</string>
+    <string name="feature_profile_version">Version %1$s</string>
+
+    <string name="feature_profile_name_title">Your name</string>
+    <string name="feature_profile_name_label">Name</string>
+    <string name="feature_profile_name_placeholder">What should we call you?</string>
+    <string name="feature_profile_save">Save</string>
+    <string name="feature_profile_cancel">Cancel</string>
+    <string name="feature_profile_close">Close</string>
+
+    <string name="feature_profile_notifications_off">Notifications are off for justDo</string>
+    <string name="feature_profile_notifications_off_body">Turn them on to get reminders and the morning summary.</string>
+    <string name="feature_profile_open_settings">Open settings</string>
+    <string name="feature_profile_photo_error">Couldn\'t use that image. Try another one.</string>
+</resources>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_onboarding_skip">Überspringen</string>
+    <string name="feature_onboarding_next">Weiter</string>
+    <string name="feature_onboarding_get_started">Los geht’s</string>
+    <string name="feature_onboarding_back">Zurück</string>
+    <string name="feature_onboarding_plan_title">Plane deinen Tag in einer Minute</string>
+    <string name="feature_onboarding_plan_body">Schreib auf, was dir durch den Kopf geht, gib ihm eine Uhrzeit, und justDo hält deine Liste in Ordnung.</string>
+    <string name="feature_onboarding_projects_title">Aufgaben in Projekten bündeln</string>
+    <string name="feature_onboarding_projects_body">Arbeit, Lernen, Zuhause: Halte alles getrennt und sieh auf einen Blick, wie weit du bist.</string>
+    <string name="feature_onboarding_finish_title">Erledige, was zählt</string>
+    <string name="feature_onboarding_finish_body">Hake Aufgaben ab, sieh deinem Tag beim Vorankommen zu und erhalte eine sanfte Erinnerung, bevor dir etwas durchrutscht.</string>
+    <string name="feature_onboarding_language_title">Wähle deine Sprache</string>
+    <string name="feature_onboarding_language_body">Wir haben die Sprache deines Handys übernommen. Du kannst sie jederzeit im Profil ändern.</string>
+    <string name="feature_onboarding_profile_title">Mach es zu deinem</string>
+    <string name="feature_onboarding_profile_body">Füg ein Bild hinzu und sag uns, wie wir dich nennen dürfen. Beides ist optional und lässt sich später im Profil ändern.</string>
+    <string name="feature_onboarding_add_photo">Foto hinzufügen</string>
+    <string name="feature_onboarding_add_photo_a11y">Foto oder Avatar hinzufügen</string>
+    <string name="feature_onboarding_change_photo_a11y">Bild ändern</string>
+    <string name="feature_onboarding_photo_hint">Aus der Galerie oder mit der Kamera</string>
+    <string name="feature_onboarding_photo_change_hint">Zum Ändern tippen</string>
+    <string name="feature_onboarding_pick_avatar">Oder wähl einen Avatar</string>
+    <string name="feature_onboarding_more_avatars">Weitere Avatare</string>
+    <string name="feature_onboarding_greeting_preview">So begrüßen wir dich: %1$s</string>
+    <string name="feature_onboarding_name_label">Dein Name</string>
+    <string name="feature_onboarding_name_placeholder">z. B. Sara</string>
+    <string name="feature_onboarding_continue">Weiter</string>
+    <string name="feature_onboarding_maybe_later">Vielleicht später</string>
+    <string name="feature_onboarding_step">Schritt %1$d von %2$d</string>
+    <string name="feature_onboarding_sample_walk">20 Minuten spazieren</string>
+    <string name="feature_onboarding_sample_morning">Morgens</string>
+    <string name="feature_onboarding_sample_sketch">Warenkorb-Screen skizzieren</string>
+    <string name="feature_onboarding_sample_grocery">Einkaufs-App</string>
+    <string name="feature_onboarding_sample_plumber">Klempner anrufen</string>
+    <string name="feature_onboarding_sample_home">Zuhause</string>
+    <string name="feature_onboarding_sample_last_one">Noch eine. Du schaffst das.</string>
+    <string name="feature_onboarding_sample_open">Öffnen</string>
+    <string name="feature_onboarding_sample_chapter">Kapitel 4 fertig lesen</string>
+    <string name="feature_onboarding_sample_reading">Leseliste</string>
+    <string name="feature_onboarding_photo_error">Dieses Bild lässt sich nicht verwenden. Versuch ein anderes.</string>
+</resources>

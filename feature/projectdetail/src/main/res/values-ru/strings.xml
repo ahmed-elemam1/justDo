@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_projectdetail_title">Проект</string>
+    <string name="feature_projectdetail_more">Другие действия</string>
+    <string name="feature_projectdetail_archive">Архивировать проект</string>
+    <string name="feature_projectdetail_unarchive">Вернуть из архива</string>
+    <string name="feature_projectdetail_delete">Удалить проект</string>
+    <string name="feature_projectdetail_delete_title">Удалить «%1$s»?</string>
+    <plurals name="feature_projectdetail_delete_body">
+        <item quantity="one">Вместе с ним удалится %d задача. Это действие нельзя отменить.</item>
+        <item quantity="few">Вместе с ним удалятся %d задачи. Это действие нельзя отменить.</item>
+        <item quantity="many">Вместе с ним удалятся %d задач. Это действие нельзя отменить.</item>
+        <item quantity="other">Вместе с ним удалятся %d задачи. Это действие нельзя отменить.</item>
+    </plurals>
+    <string name="feature_projectdetail_delete_body_empty">Это действие нельзя отменить.</string>
+    <string name="feature_projectdetail_delete_confirm">Удалить</string>
+    <string name="feature_projectdetail_cancel">Отмена</string>
+    <string name="feature_projectdetail_status_active">Активный</string>
+    <string name="feature_projectdetail_status_completed">Завершён</string>
+    <string name="feature_projectdetail_status_archived">В архиве</string>
+    <string name="feature_projectdetail_stat_tasks">Задачи</string>
+    <string name="feature_projectdetail_stat_done">Готово</string>
+    <string name="feature_projectdetail_stat_left">Осталось</string>
+    <string name="feature_projectdetail_range">%1$s – %2$s</string>
+    <string name="feature_projectdetail_started">Начат %1$s</string>
+    <string name="feature_projectdetail_section_open">Открытые</string>
+    <string name="feature_projectdetail_section_done">Выполненные</string>
+    <string name="feature_projectdetail_today">Сегодня</string>
+    <string name="feature_projectdetail_tomorrow">Завтра</string>
+    <string name="feature_projectdetail_yesterday">Вчера</string>
+    <string name="feature_projectdetail_no_date">Без даты</string>
+    <string name="feature_projectdetail_empty_title">Задач пока нет</string>
+    <string name="feature_projectdetail_empty_body">Добавьте первую задачу, и она появится здесь.</string>
+    <string name="feature_projectdetail_add_task">Добавить задачу</string>
+    <string name="feature_projectdetail_add_task_to_project">Добавить задачу в этот проект</string>
+    <string name="feature_projectdetail_no_matches">Нет задач по этому фильтру.</string>
+    <string name="feature_projectdetail_not_found">Этого проекта больше нет.</string>
+</resources>

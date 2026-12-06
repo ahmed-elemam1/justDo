@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_search_back">رجوع</string>
+    <string name="feature_search_placeholder">ابحث في المهام والمشاريع</string>
+    <string name="feature_search_clear">مسح البحث</string>
+    <string name="feature_search_filter_all">الكل</string>
+    <string name="feature_search_filter_tasks">المهام</string>
+    <string name="feature_search_filter_projects">المشاريع</string>
+    <string name="feature_search_section_projects">المشاريع · %1$d</string>
+    <string name="feature_search_section_tasks">المهام · %1$d</string>
+    <string name="feature_search_recent">عمليات البحث الأخيرة</string>
+    <string name="feature_search_clear_recent">مسح</string>
+    <string name="feature_search_hint_title">ابحث عن أي شيء</string>
+    <string name="feature_search_hint_body">ابحث في مهامك ومشاريعك بالاسم أو الملاحظات.</string>
+    <string name="feature_search_no_results">لا نتائج لـ«%1$s»</string>
+    <string name="feature_search_no_results_body">جرّب كلمة أخرى، أو تحقّق من الإملاء.</string>
+    <string name="feature_search_today">اليوم</string>
+    <string name="feature_search_tomorrow">غدًا</string>
+    <string name="feature_search_yesterday">أمس</string>
+    <string name="feature_search_day_with_time">%1$s، %2$s</string>
+</resources>

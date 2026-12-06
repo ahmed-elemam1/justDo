@@ -1,0 +1,40 @@
+<resources>
+    <string name="feature_projectdetail_title">Project</string>
+    <string name="feature_projectdetail_more">More options</string>
+    <string name="feature_projectdetail_archive">Archive project</string>
+    <string name="feature_projectdetail_unarchive">Unarchive project</string>
+    <string name="feature_projectdetail_delete">Delete project</string>
+
+    <string name="feature_projectdetail_delete_title">Delete “%1$s”?</string>
+    <plurals name="feature_projectdetail_delete_body">
+        <item quantity="one">This also deletes its %d task. This can\'t be undone.</item>
+        <item quantity="other">This also deletes its %d tasks. This can\'t be undone.</item>
+    </plurals>
+    <string name="feature_projectdetail_delete_body_empty">This can\'t be undone.</string>
+    <string name="feature_projectdetail_delete_confirm">Delete</string>
+    <string name="feature_projectdetail_cancel">Cancel</string>
+
+    <string name="feature_projectdetail_status_active">Active</string>
+    <string name="feature_projectdetail_status_completed">Completed</string>
+    <string name="feature_projectdetail_status_archived">Archived</string>
+
+    <string name="feature_projectdetail_stat_tasks">Tasks</string>
+    <string name="feature_projectdetail_stat_done">Done</string>
+    <string name="feature_projectdetail_stat_left">Left</string>
+    <string name="feature_projectdetail_range">%1$s – %2$s</string>
+    <string name="feature_projectdetail_started">Started %1$s</string>
+
+    <string name="feature_projectdetail_section_open">Open</string>
+    <string name="feature_projectdetail_section_done">Done</string>
+    <string name="feature_projectdetail_today">Today</string>
+    <string name="feature_projectdetail_tomorrow">Tomorrow</string>
+    <string name="feature_projectdetail_yesterday">Yesterday</string>
+    <string name="feature_projectdetail_no_date">No date</string>
+
+    <string name="feature_projectdetail_empty_title">No tasks yet</string>
+    <string name="feature_projectdetail_empty_body">Add the first task and it\'ll show up here.</string>
+    <string name="feature_projectdetail_add_task">Add task</string>
+    <string name="feature_projectdetail_add_task_to_project">Add task to this project</string>
+    <string name="feature_projectdetail_no_matches">No tasks match this filter.</string>
+    <string name="feature_projectdetail_not_found">This project no longer exists.</string>
+</resources>

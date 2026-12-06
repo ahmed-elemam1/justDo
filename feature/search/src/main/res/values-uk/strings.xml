@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_search_back">Назад</string>
+    <string name="feature_search_placeholder">Пошук завдань і проєктів</string>
+    <string name="feature_search_clear">Очистити пошук</string>
+    <string name="feature_search_filter_all">Усі</string>
+    <string name="feature_search_filter_tasks">Завдання</string>
+    <string name="feature_search_filter_projects">Проєкти</string>
+    <string name="feature_search_section_projects">Проєкти · %1$d</string>
+    <string name="feature_search_section_tasks">Завдання · %1$d</string>
+    <string name="feature_search_recent">Нещодавні запити</string>
+    <string name="feature_search_clear_recent">Очистити</string>
+    <string name="feature_search_hint_title">Знайдіть що завгодно</string>
+    <string name="feature_search_hint_body">Шукайте завдання й проєкти за назвою або нотатками.</string>
+    <string name="feature_search_no_results">За запитом «%1$s» нічого не знайдено</string>
+    <string name="feature_search_no_results_body">Спробуйте інше слово або перевірте написання.</string>
+    <string name="feature_search_today">Сьогодні</string>
+    <string name="feature_search_tomorrow">Завтра</string>
+    <string name="feature_search_yesterday">Учора</string>
+    <string name="feature_search_day_with_time">%1$s, %2$s</string>
+</resources>

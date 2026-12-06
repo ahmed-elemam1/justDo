@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_notifications_title">Notificaciones</string>
+    <string name="feature_notifications_settings">Ajustes de notificaciones</string>
+    <string name="feature_notifications_needs_attention">Requiere atención</string>
+    <string name="feature_notifications_coming_up_today">Próximamente · Hoy</string>
+    <string name="feature_notifications_coming_up_tomorrow">Próximamente · Mañana</string>
+    <string name="feature_notifications_reminder_at">Recordatorio a las %1$s</string>
+    <string name="feature_notifications_reminder_at_project">Recordatorio a las %1$s · %2$s</string>
+    <string name="feature_notifications_was_due_at">Vencía a las %1$s</string>
+    <string name="feature_notifications_was_due">Vencía %1$s</string>
+    <string name="feature_notifications_was_due_day_time">Vencía %1$s, %2$s</string>
+    <string name="feature_notifications_yesterday">ayer</string>
+    <string name="feature_notifications_morning_summary">Resumen de la mañana</string>
+    <plurals name="feature_notifications_morning_summary_tasks">
+        <item quantity="one">%d tarea para hoy</item>
+        <item quantity="many">%d tareas para hoy</item>
+        <item quantity="other">%d tareas para hoy</item>
+    </plurals>
+    <string name="feature_notifications_morning_summary_none">Nada pendiente por ahora</string>
+    <string name="feature_notifications_caught_up_title">Lo tienes todo al día</string>
+    <string name="feature_notifications_caught_up_body">Nada atrasado y ningún recordatorio próximo. Ponle una hora y un recordatorio a una tarea y aparecerá aquí.</string>
+    <string name="feature_notifications_add_task">Añadir una tarea</string>
+    <string name="feature_notifications_swipe_done">Hecha</string>
+    <string name="feature_notifications_swipe_tomorrow">Mañana</string>
+    <string name="feature_notifications_swipe_turn_off">Desactivar</string>
+    <string name="feature_notifications_done_message">Marcada como hecha</string>
+    <string name="feature_notifications_moved_message">Pasada a mañana</string>
+    <string name="feature_notifications_reminder_off_message">Recordatorio desactivado</string>
+    <string name="feature_notifications_undo">Deshacer</string>
+</resources>

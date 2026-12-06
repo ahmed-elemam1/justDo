@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_calendar_today">Сегодня</string>
+    <string name="feature_calendar_search">Поиск задач</string>
+    <string name="feature_calendar_new">Новая</string>
+    <string name="feature_calendar_done_today">Сегодня выполнено %1$d из %2$d</string>
+    <string name="feature_calendar_done_on_day">Выполнено %1$d из %2$d</string>
+    <string name="feature_calendar_nothing_scheduled">Ничего не запланировано</string>
+    <string name="feature_calendar_morning">Утро</string>
+    <string name="feature_calendar_afternoon">День</string>
+    <string name="feature_calendar_evening">Вечер</string>
+    <string name="feature_calendar_free_today">На сегодня задач нет</string>
+    <string name="feature_calendar_free_day">На %1$s задач нет</string>
+    <string name="feature_calendar_free_body">Отдохните или запланируйте что-нибудь небольшое на этот день.</string>
+    <string name="feature_calendar_add_task">Добавить задачу</string>
+    <string name="feature_calendar_no_matches">Нет задач по этому фильтру.</string>
+    <string name="feature_calendar_choose_month">%1$s, выбрать месяц или год</string>
+    <string name="feature_calendar_previous_month">Предыдущий месяц</string>
+    <string name="feature_calendar_next_month">Следующий месяц</string>
+    <string name="feature_calendar_previous_month_named">Предыдущий месяц, %1$s</string>
+    <string name="feature_calendar_next_month_named">Следующий месяц, %1$s</string>
+    <string name="feature_calendar_previous_year">Предыдущий год</string>
+    <string name="feature_calendar_next_year">Следующий год</string>
+    <string name="feature_calendar_picker_choose_month">Выберите месяц</string>
+    <string name="feature_calendar_picker_back_to_days">Назад к дням</string>
+    <string name="feature_calendar_close">Закрыть</string>
+    <string name="feature_calendar_day_today">Сегодня, %1$s</string>
+    <string name="feature_calendar_day_has_tasks">%1$s, есть задачи</string>
+</resources>

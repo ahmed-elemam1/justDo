@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_home_today">Heute</string>
+    <string name="feature_home_view_tasks">Aufgaben ansehen</string>
+    <string name="feature_home_in_progress">In Arbeit</string>
+    <string name="feature_home_projects">Projekte</string>
+    <string name="feature_home_see_all">Alle ansehen</string>
+    <string name="feature_home_notifications">Benachrichtigungen</string>
+    <string name="feature_home_open_profile">Profil öffnen</string>
+    <string name="feature_home_notifications_attention">Benachrichtigungen, etwas braucht deine Aufmerksamkeit</string>
+    <string name="feature_home_focus_all_done">Alles erledigt. Genieß den Rest des Tages.</string>
+    <string name="feature_home_focus_nothing_due">Heute ist nichts fällig.</string>
+    <plurals name="feature_home_focus_remaining">
+        <item quantity="one">Noch eine, dann gehört der Tag dir.</item>
+        <item quantity="other">Noch %d. Du schaffst das.</item>
+    </plurals>
+    <string name="feature_home_progress_count">%1$d von %2$d</string>
+    <string name="feature_home_left">noch %1$d</string>
+    <string name="feature_home_due">Fällig %1$s</string>
+    <string name="feature_home_no_due">Kein Fälligkeitsdatum</string>
+    <string name="feature_home_empty_title">Dein Tag ist noch frei</string>
+    <string name="feature_home_empty_body">Leg deine erste Aufgabe an oder starte ein Projekt, um Zusammengehöriges zu bündeln.</string>
+    <string name="feature_home_empty_add_task">Erste Aufgabe anlegen</string>
+    <string name="feature_home_empty_add_project">Projekt starten</string>
+</resources>

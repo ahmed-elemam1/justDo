@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Only the few labels the shared components show by themselves; screens pass in everything else. -->
+    <string name="core_designsystem_back">Back</string>
+    <string name="core_designsystem_create">Create</string>
+    <string name="core_designsystem_today">Today</string>
+    <!-- After the big "done" number on the Today card: "7 | of 8 tasks done". Quantity = total. -->
+    <plurals name="core_designsystem_focus_of_total">
+        <item quantity="one">of %d task done</item>
+        <item quantity="other">of %d tasks done</item>
+    </plurals>
+    <!-- TalkBack reads the number and the line together. Quantity = total. -->
+    <plurals name="core_designsystem_focus_done_a11y">
+        <item quantity="one">%1$d of %2$d task done</item>
+        <item quantity="other">%1$d of %2$d tasks done</item>
+    </plurals>
+    <string name="core_designsystem_mark_done">Mark “%1$s” as done</string>
+    <string name="core_designsystem_mark_not_done">Mark “%1$s” as not done</string>
+</resources>

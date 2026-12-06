@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_home_today">Сегодня</string>
+    <string name="feature_home_view_tasks">Открыть задачи</string>
+    <string name="feature_home_in_progress">В работе</string>
+    <string name="feature_home_projects">Проекты</string>
+    <string name="feature_home_see_all">Все</string>
+    <string name="feature_home_notifications">Уведомления</string>
+    <string name="feature_home_open_profile">Открыть профиль</string>
+    <string name="feature_home_notifications_attention">Уведомления: кое-что требует внимания</string>
+    <string name="feature_home_focus_all_done">Всё сделано. Остаток дня — ваш.</string>
+    <string name="feature_home_focus_nothing_due">На сегодня задач нет.</string>
+    <plurals name="feature_home_focus_remaining">
+        <item quantity="one">Осталась %d задача. Вы справитесь.</item>
+        <item quantity="few">Осталось %d задачи. Вы справитесь.</item>
+        <item quantity="many">Осталось %d задач. Вы справитесь.</item>
+        <item quantity="other">Осталось %d задачи. Вы справитесь.</item>
+    </plurals>
+    <string name="feature_home_progress_count">%1$d из %2$d</string>
+    <string name="feature_home_left">Осталось %1$d</string>
+    <string name="feature_home_due">Срок: %1$s</string>
+    <string name="feature_home_no_due">Без срока</string>
+    <string name="feature_home_empty_title">Ваш день свободен</string>
+    <string name="feature_home_empty_body">Добавьте первую задачу или начните проект, чтобы держать связанные задачи вместе.</string>
+    <string name="feature_home_empty_add_task">Добавить первую задачу</string>
+    <string name="feature_home_empty_add_project">Начать проект</string>
+</resources>

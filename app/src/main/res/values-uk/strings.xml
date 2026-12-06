@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_home">Головна</string>
+    <string name="nav_tasks">Завдання</string>
+    <string name="nav_projects">Проєкти</string>
+    <string name="nav_profile">Профіль</string>
+    <string name="nav_create">Створити завдання або проєкт</string>
+    <string name="create_title">Створити</string>
+    <string name="create_subtitle">Що ви хочете додати?</string>
+    <string name="create_close">Закрити</string>
+    <string name="create_new_task">Нове завдання</string>
+    <string name="create_new_task_body">Щось зробити: з датою та нагадуванням</string>
+    <string name="create_new_project">Новий проєкт</string>
+    <string name="create_new_project_body">Об’єднуйте пов’язані завдання й стежте за поступом</string>
+    <string name="task_added">Завдання додано</string>
+    <string name="task_added_undo">Скасувати</string>
+    <string name="task_added_today">Сьогодні</string>
+    <string name="task_added_tomorrow">Завтра</string>
+    <string name="task_added_detail">%1$s · %2$s</string>
+    <string name="task_added_when_with_time">%1$s, %2$s</string>
+</resources>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_calendar_today">Heute</string>
+    <string name="feature_calendar_search">Aufgaben suchen</string>
+    <string name="feature_calendar_new">Neu</string>
+    <string name="feature_calendar_done_today">Heute %1$d von %2$d erledigt</string>
+    <string name="feature_calendar_done_on_day">%1$d von %2$d erledigt</string>
+    <string name="feature_calendar_nothing_scheduled">Nichts geplant</string>
+    <string name="feature_calendar_morning">Morgens</string>
+    <string name="feature_calendar_afternoon">Nachmittags</string>
+    <string name="feature_calendar_evening">Abends</string>
+    <string name="feature_calendar_free_today">Heute ist nichts fällig</string>
+    <string name="feature_calendar_free_day">Am %1$s ist nichts fällig</string>
+    <string name="feature_calendar_free_body">Genieß die freie Zeit oder plane eine Kleinigkeit für diesen Tag.</string>
+    <string name="feature_calendar_add_task">Aufgabe hinzufügen</string>
+    <string name="feature_calendar_no_matches">Keine Aufgaben für diesen Filter.</string>
+    <string name="feature_calendar_choose_month">%1$s, Monat oder Jahr wählen</string>
+    <string name="feature_calendar_previous_month">Vorheriger Monat</string>
+    <string name="feature_calendar_next_month">Nächster Monat</string>
+    <string name="feature_calendar_previous_month_named">Vorheriger Monat, %1$s</string>
+    <string name="feature_calendar_next_month_named">Nächster Monat, %1$s</string>
+    <string name="feature_calendar_previous_year">Vorheriges Jahr</string>
+    <string name="feature_calendar_next_year">Nächstes Jahr</string>
+    <string name="feature_calendar_picker_choose_month">Wähle einen Monat</string>
+    <string name="feature_calendar_picker_back_to_days">Zurück zu den Tagen</string>
+    <string name="feature_calendar_close">Schließen</string>
+    <string name="feature_calendar_day_today">Heute, %1$s</string>
+    <string name="feature_calendar_day_has_tasks">%1$s, mit Aufgaben</string>
+</resources>

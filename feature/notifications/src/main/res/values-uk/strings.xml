@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_notifications_title">Сповіщення</string>
+    <string name="feature_notifications_settings">Налаштування сповіщень</string>
+    <string name="feature_notifications_needs_attention">Потребує уваги</string>
+    <string name="feature_notifications_coming_up_today">Незабаром · Сьогодні</string>
+    <string name="feature_notifications_coming_up_tomorrow">Незабаром · Завтра</string>
+    <string name="feature_notifications_reminder_at">Нагадування о %1$s</string>
+    <string name="feature_notifications_reminder_at_project">Нагадування о %1$s · %2$s</string>
+    <string name="feature_notifications_was_due_at">Термін був о %1$s</string>
+    <string name="feature_notifications_was_due">Термін був %1$s</string>
+    <string name="feature_notifications_was_due_day_time">Термін був %1$s, %2$s</string>
+    <string name="feature_notifications_yesterday">учора</string>
+    <string name="feature_notifications_morning_summary">Ранкове зведення</string>
+    <plurals name="feature_notifications_morning_summary_tasks">
+        <item quantity="one">%d завдання на сьогодні</item>
+        <item quantity="few">%d завдання на сьогодні</item>
+        <item quantity="many">%d завдань на сьогодні</item>
+        <item quantity="other">%d завдання на сьогодні</item>
+    </plurals>
+    <string name="feature_notifications_morning_summary_none">Поки нічого не заплановано</string>
+    <string name="feature_notifications_caught_up_title">Усе під контролем</string>
+    <string name="feature_notifications_caught_up_body">Прострочених завдань немає, нагадувань поки теж. Укажіть для завдання час і нагадування, і воно з’явиться тут.</string>
+    <string name="feature_notifications_add_task">Додати завдання</string>
+    <string name="feature_notifications_swipe_done">Виконано</string>
+    <string name="feature_notifications_swipe_tomorrow">Завтра</string>
+    <string name="feature_notifications_swipe_turn_off">Вимкнути</string>
+    <string name="feature_notifications_done_message">Позначено як виконане</string>
+    <string name="feature_notifications_moved_message">Перенесено на завтра</string>
+    <string name="feature_notifications_reminder_off_message">Нагадування вимкнено</string>
+    <string name="feature_notifications_undo">Скасувати</string>
+</resources>

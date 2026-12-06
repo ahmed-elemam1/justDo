@@ -1,0 +1,35 @@
+<resources>
+    <string name="feature_projects_title">Projects</string>
+    <string name="feature_projects_summary">%1$d active · %2$s</string>
+    <string name="feature_projects_search">Search</string>
+    <string name="feature_projects_new">New</string>
+
+    <string name="feature_projects_filter_active">Active</string>
+    <string name="feature_projects_filter_completed">Completed</string>
+    <string name="feature_projects_filter_archived">Archived</string>
+
+    <string name="feature_projects_tile_left">%1$s · %2$d left</string>
+    <string name="feature_projects_tile_all_done">%1$s · all done</string>
+    <string name="feature_projects_tile_empty">No tasks yet</string>
+
+    <string name="feature_projects_due_soon">Due soon</string>
+    <plurals name="feature_projects_days_left">
+        <item quantity="one">%d day left</item>
+        <item quantity="other">%d days left</item>
+    </plurals>
+    <string name="feature_projects_ends_today">Ends today</string>
+    <plurals name="feature_projects_ended_ago">
+        <item quantity="one">Ended %d day ago</item>
+        <item quantity="other">Ended %d days ago</item>
+    </plurals>
+    <string name="feature_projects_progress_count">%1$d of %2$d tasks</string>
+    <string name="feature_projects_ends_on">Ends %1$s</string>
+
+    <string name="feature_projects_empty_active_title">No active projects</string>
+    <string name="feature_projects_empty_active_body">Start a project to keep related tasks together.</string>
+    <string name="feature_projects_empty_completed_title">Nothing completed yet</string>
+    <string name="feature_projects_empty_completed_body">Finish every task in a project and it shows up here.</string>
+    <string name="feature_projects_empty_archived_title">No archived projects</string>
+    <string name="feature_projects_empty_archived_body">Archive a project from its page to tidy it away without losing anything.</string>
+    <string name="feature_projects_new_project">New project</string>
+</resources>

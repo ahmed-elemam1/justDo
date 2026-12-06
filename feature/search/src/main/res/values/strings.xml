@@ -1,0 +1,23 @@
+<resources>
+    <string name="feature_search_back">Back</string>
+    <string name="feature_search_placeholder">Search tasks and projects</string>
+    <string name="feature_search_clear">Clear search</string>
+
+    <string name="feature_search_filter_all">All</string>
+    <string name="feature_search_filter_tasks">Tasks</string>
+    <string name="feature_search_filter_projects">Projects</string>
+    <string name="feature_search_section_projects">Projects · %1$d</string>
+    <string name="feature_search_section_tasks">Tasks · %1$d</string>
+
+    <string name="feature_search_recent">Recent searches</string>
+    <string name="feature_search_clear_recent">Clear</string>
+    <string name="feature_search_hint_title">Find anything</string>
+    <string name="feature_search_hint_body">Search your tasks and projects by name or notes.</string>
+    <string name="feature_search_no_results">No results for “%1$s”</string>
+    <string name="feature_search_no_results_body">Try a different word, or check the spelling.</string>
+
+    <string name="feature_search_today">Today</string>
+    <string name="feature_search_tomorrow">Tomorrow</string>
+    <string name="feature_search_yesterday">Yesterday</string>
+    <string name="feature_search_day_with_time">%1$s, %2$s</string>
+</resources>

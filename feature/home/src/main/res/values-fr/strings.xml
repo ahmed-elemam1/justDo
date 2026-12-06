@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_home_today">Aujourd’hui</string>
+    <string name="feature_home_view_tasks">Voir les tâches</string>
+    <string name="feature_home_in_progress">En cours</string>
+    <string name="feature_home_projects">Projets</string>
+    <string name="feature_home_see_all">Tout voir</string>
+    <string name="feature_home_notifications">Notifications</string>
+    <string name="feature_home_open_profile">Ouvrir le profil</string>
+    <string name="feature_home_notifications_attention">Notifications, quelque chose demande ton attention</string>
+    <string name="feature_home_focus_all_done">Tout est fait. Profite du reste de ta journée.</string>
+    <string name="feature_home_focus_nothing_due">Rien de prévu aujourd’hui.</string>
+    <plurals name="feature_home_focus_remaining">
+        <item quantity="one">Plus qu’une, et la journée est à toi.</item>
+        <item quantity="many">Encore %d. Tu vas y arriver !</item>
+        <item quantity="other">Encore %d. Tu vas y arriver !</item>
+    </plurals>
+    <string name="feature_home_progress_count">%1$d sur %2$d</string>
+    <string name="feature_home_left">%1$d restantes</string>
+    <string name="feature_home_due">Pour %1$s</string>
+    <string name="feature_home_no_due">Sans échéance</string>
+    <string name="feature_home_empty_title">Ta journée est libre</string>
+    <string name="feature_home_empty_body">Ajoute ta première tâche, ou lance un projet pour regrouper les tâches liées.</string>
+    <string name="feature_home_empty_add_task">Ajouter ta première tâche</string>
+    <string name="feature_home_empty_add_project">Lancer un projet</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_addproject_title">مشروع جديد</string>
+    <string name="feature_addproject_name">اسم المشروع</string>
+    <string name="feature_addproject_name_placeholder">مثال: إعادة تصميم تطبيق البقالة</string>
+    <string name="feature_addproject_name_error">سمِّ مشروعك أولًا</string>
+    <string name="feature_addproject_description">الوصف</string>
+    <string name="feature_addproject_description_placeholder">عمّ يدور هذا المشروع؟ (اختياري)</string>
+    <string name="feature_addproject_colour">اللون</string>
+    <string name="feature_addproject_icon">الأيقونة</string>
+    <string name="feature_addproject_start">تاريخ البدء</string>
+    <string name="feature_addproject_end">تاريخ الانتهاء</string>
+    <string name="feature_addproject_no_end">بلا تاريخ انتهاء</string>
+    <string name="feature_addproject_create">إنشاء المشروع</string>
+    <string name="feature_addproject_ok">حسنًا</string>
+    <string name="feature_addproject_cancel">إلغاء</string>
+    <string name="feature_addproject_clear">مسح</string>
+</resources>

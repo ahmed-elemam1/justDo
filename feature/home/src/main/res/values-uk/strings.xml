@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_home_today">Сьогодні</string>
+    <string name="feature_home_view_tasks">Переглянути завдання</string>
+    <string name="feature_home_in_progress">У роботі</string>
+    <string name="feature_home_projects">Проєкти</string>
+    <string name="feature_home_see_all">Усі</string>
+    <string name="feature_home_notifications">Сповіщення</string>
+    <string name="feature_home_open_profile">Відкрити профіль</string>
+    <string name="feature_home_notifications_attention">Сповіщення: дещо потребує уваги</string>
+    <string name="feature_home_focus_all_done">Усе зроблено. Решта дня — ваша.</string>
+    <string name="feature_home_focus_nothing_due">На сьогодні завдань немає.</string>
+    <plurals name="feature_home_focus_remaining">
+        <item quantity="one">Лишилося %d завдання. Ви впораєтеся.</item>
+        <item quantity="few">Лишилося %d завдання. Ви впораєтеся.</item>
+        <item quantity="many">Лишилося %d завдань. Ви впораєтеся.</item>
+        <item quantity="other">Лишилося %d завдання. Ви впораєтеся.</item>
+    </plurals>
+    <string name="feature_home_progress_count">%1$d з %2$d</string>
+    <string name="feature_home_left">Лишилося %1$d</string>
+    <string name="feature_home_due">Термін: %1$s</string>
+    <string name="feature_home_no_due">Без терміну</string>
+    <string name="feature_home_empty_title">Ваш день вільний</string>
+    <string name="feature_home_empty_body">Додайте перше завдання або почніть проєкт, щоб тримати пов’язані завдання разом.</string>
+    <string name="feature_home_empty_add_task">Додати перше завдання</string>
+    <string name="feature_home_empty_add_project">Почати проєкт</string>
+</resources>

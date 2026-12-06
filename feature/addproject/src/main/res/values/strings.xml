@@ -1,0 +1,17 @@
+<resources>
+    <string name="feature_addproject_title">New project</string>
+    <string name="feature_addproject_name">Project name</string>
+    <string name="feature_addproject_name_placeholder">e.g. Grocery app redesign</string>
+    <string name="feature_addproject_name_error">Give your project a name</string>
+    <string name="feature_addproject_description">Description</string>
+    <string name="feature_addproject_description_placeholder">What is this project about? (optional)</string>
+    <string name="feature_addproject_colour">Colour</string>
+    <string name="feature_addproject_icon">Icon</string>
+    <string name="feature_addproject_start">Start date</string>
+    <string name="feature_addproject_end">End date</string>
+    <string name="feature_addproject_no_end">No end date</string>
+    <string name="feature_addproject_create">Create project</string>
+    <string name="feature_addproject_ok">OK</string>
+    <string name="feature_addproject_cancel">Cancel</string>
+    <string name="feature_addproject_clear">Clear</string>
+</resources>

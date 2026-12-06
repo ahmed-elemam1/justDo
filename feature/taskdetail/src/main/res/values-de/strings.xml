@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_taskdetail_title">Aufgabe</string>
+    <string name="feature_taskdetail_edit">Aufgabe bearbeiten</string>
+    <string name="feature_taskdetail_more">Weitere Optionen</string>
+    <string name="feature_taskdetail_delete">Aufgabe löschen</string>
+    <string name="feature_taskdetail_delete_title">„%1$s“ löschen?</string>
+    <string name="feature_taskdetail_delete_body">Das lässt sich nicht rückgängig machen.</string>
+    <string name="feature_taskdetail_delete_confirm">Löschen</string>
+    <string name="feature_taskdetail_cancel">Abbrechen</string>
+    <string name="feature_taskdetail_project">Projekt</string>
+    <string name="feature_taskdetail_no_project">Kein Projekt</string>
+    <string name="feature_taskdetail_due">Fällig</string>
+    <string name="feature_taskdetail_no_date">Kein Datum</string>
+    <string name="feature_taskdetail_reminder">Erinnerung</string>
+    <string name="feature_taskdetail_no_reminder">Keine Erinnerung</string>
+    <plurals name="feature_taskdetail_reminder_minutes">
+        <item quantity="one">%d Min. vorher</item>
+        <item quantity="other">%d Min. vorher</item>
+    </plurals>
+    <string name="feature_taskdetail_reminder_hour">1 Std. vorher</string>
+    <string name="feature_taskdetail_added">Hinzugefügt</string>
+    <string name="feature_taskdetail_completed">Erledigt</string>
+    <string name="feature_taskdetail_today">Heute</string>
+    <string name="feature_taskdetail_tomorrow">Morgen</string>
+    <string name="feature_taskdetail_yesterday">Gestern</string>
+    <string name="feature_taskdetail_day_time">%1$s · %2$s</string>
+    <string name="feature_taskdetail_status">Status</string>
+    <string name="feature_taskdetail_mark_done">Als erledigt markieren</string>
+    <string name="feature_taskdetail_mark_not_done">Als nicht erledigt markieren</string>
+    <string name="feature_taskdetail_not_found">Diese Aufgabe gibt es nicht mehr.</string>
+</resources>

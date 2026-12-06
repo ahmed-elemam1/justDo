@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_taskdetail_title">Завдання</string>
+    <string name="feature_taskdetail_edit">Редагувати завдання</string>
+    <string name="feature_taskdetail_more">Інші дії</string>
+    <string name="feature_taskdetail_delete">Видалити завдання</string>
+    <string name="feature_taskdetail_delete_title">Видалити «%1$s»?</string>
+    <string name="feature_taskdetail_delete_body">Цю дію не можна скасувати.</string>
+    <string name="feature_taskdetail_delete_confirm">Видалити</string>
+    <string name="feature_taskdetail_cancel">Скасувати</string>
+    <string name="feature_taskdetail_project">Проєкт</string>
+    <string name="feature_taskdetail_no_project">Без проєкту</string>
+    <string name="feature_taskdetail_due">Термін</string>
+    <string name="feature_taskdetail_no_date">Без дати</string>
+    <string name="feature_taskdetail_reminder">Нагадування</string>
+    <string name="feature_taskdetail_no_reminder">Без нагадування</string>
+    <plurals name="feature_taskdetail_reminder_minutes">
+        <item quantity="one">За %d хв</item>
+        <item quantity="few">За %d хв</item>
+        <item quantity="many">За %d хв</item>
+        <item quantity="other">За %d хв</item>
+    </plurals>
+    <string name="feature_taskdetail_reminder_hour">За 1 год</string>
+    <string name="feature_taskdetail_added">Додано</string>
+    <string name="feature_taskdetail_completed">Виконано</string>
+    <string name="feature_taskdetail_today">Сьогодні</string>
+    <string name="feature_taskdetail_tomorrow">Завтра</string>
+    <string name="feature_taskdetail_yesterday">Учора</string>
+    <string name="feature_taskdetail_day_time">%1$s · %2$s</string>
+    <string name="feature_taskdetail_status">Статус</string>
+    <string name="feature_taskdetail_mark_done">Позначити як виконане</string>
+    <string name="feature_taskdetail_mark_not_done">Зняти позначку виконання</string>
+    <string name="feature_taskdetail_not_found">Цього завдання більше немає.</string>
+</resources>

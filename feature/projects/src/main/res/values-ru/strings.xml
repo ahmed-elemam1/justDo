@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_projects_title">Проекты</string>
+    <string name="feature_projects_summary">Активных: %1$d · %2$s</string>
+    <string name="feature_projects_search">Поиск</string>
+    <string name="feature_projects_new">Новый</string>
+    <string name="feature_projects_filter_active">Активные</string>
+    <string name="feature_projects_filter_completed">Завершённые</string>
+    <string name="feature_projects_filter_archived">В архиве</string>
+    <string name="feature_projects_tile_left">%1$s · осталось %2$d</string>
+    <string name="feature_projects_tile_all_done">%1$s · всё готово</string>
+    <string name="feature_projects_tile_empty">Задач пока нет</string>
+    <string name="feature_projects_due_soon">Скоро срок</string>
+    <plurals name="feature_projects_days_left">
+        <item quantity="one">Остался %d день</item>
+        <item quantity="few">Осталось %d дня</item>
+        <item quantity="many">Осталось %d дней</item>
+        <item quantity="other">Осталось %d дня</item>
+    </plurals>
+    <string name="feature_projects_ends_today">Заканчивается сегодня</string>
+    <plurals name="feature_projects_ended_ago">
+        <item quantity="one">Завершён %d день назад</item>
+        <item quantity="few">Завершён %d дня назад</item>
+        <item quantity="many">Завершён %d дней назад</item>
+        <item quantity="other">Завершён %d дня назад</item>
+    </plurals>
+    <string name="feature_projects_progress_count">Задачи: %1$d из %2$d</string>
+    <string name="feature_projects_ends_on">До %1$s</string>
+    <string name="feature_projects_empty_active_title">Нет активных проектов</string>
+    <string name="feature_projects_empty_active_body">Начните проект, чтобы держать связанные задачи вместе.</string>
+    <string name="feature_projects_empty_completed_title">Завершённых пока нет</string>
+    <string name="feature_projects_empty_completed_body">Выполните все задачи проекта, и он появится здесь.</string>
+    <string name="feature_projects_empty_archived_title">Архив пуст</string>
+    <string name="feature_projects_empty_archived_body">Отправьте проект в архив с его страницы, чтобы убрать его, ничего не потеряв.</string>
+    <string name="feature_projects_new_project">Новый проект</string>
+</resources>

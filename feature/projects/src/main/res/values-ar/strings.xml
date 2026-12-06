@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_projects_title">المشاريع</string>
+    <string name="feature_projects_summary">%1$d نشط · %2$s</string>
+    <string name="feature_projects_search">بحث</string>
+    <string name="feature_projects_new">جديد</string>
+    <string name="feature_projects_filter_active">النشطة</string>
+    <string name="feature_projects_filter_completed">المكتملة</string>
+    <string name="feature_projects_filter_archived">المؤرشفة</string>
+    <string name="feature_projects_tile_left">%1$s · متبقٍ %2$d</string>
+    <string name="feature_projects_tile_all_done">%1$s · اكتملت كلها</string>
+    <string name="feature_projects_tile_empty">لا مهام بعد</string>
+    <string name="feature_projects_due_soon">ينتهي قريبًا</string>
+    <plurals name="feature_projects_days_left">
+        <item quantity="zero">لم يبقَ أي يوم</item>
+        <item quantity="one">بقي يوم واحد</item>
+        <item quantity="two">بقي يومان</item>
+        <item quantity="few">بقيت %d أيام</item>
+        <item quantity="many">بقي %d يومًا</item>
+        <item quantity="other">بقي %d يوم</item>
+    </plurals>
+    <string name="feature_projects_ends_today">ينتهي اليوم</string>
+    <plurals name="feature_projects_ended_ago">
+        <item quantity="zero">انتهى اليوم</item>
+        <item quantity="one">انتهى منذ يوم</item>
+        <item quantity="two">انتهى منذ يومين</item>
+        <item quantity="few">انتهى منذ %d أيام</item>
+        <item quantity="many">انتهى منذ %d يومًا</item>
+        <item quantity="other">انتهى منذ %d يوم</item>
+    </plurals>
+    <string name="feature_projects_progress_count">المهام: %1$d من %2$d</string>
+    <string name="feature_projects_ends_on">ينتهي %1$s</string>
+    <string name="feature_projects_empty_active_title">لا مشاريع نشطة</string>
+    <string name="feature_projects_empty_active_body">ابدأ مشروعًا لتجمع المهام المترابطة معًا.</string>
+    <string name="feature_projects_empty_completed_title">لا شيء مكتمل بعد</string>
+    <string name="feature_projects_empty_completed_body">أنجز كل مهام مشروع ما وسيظهر هنا.</string>
+    <string name="feature_projects_empty_archived_title">لا مشاريع مؤرشفة</string>
+    <string name="feature_projects_empty_archived_body">أرشف مشروعًا من صفحته لتُبعده عن الطريق دون أن تفقد شيئًا.</string>
+    <string name="feature_projects_new_project">مشروع جديد</string>
+</resources>

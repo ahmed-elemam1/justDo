@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App theme: Compose draws everything; this only sets the window background
+         so there's no white flash between the splash and the first frame. -->
+    <!-- AppCompat parent: AppCompatActivity needs it, and it applies the per-app language below Android 13. -->
+    <style name="Theme.JustDo" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/justdo_bg</item>
+    </style>
+
+    <!-- Launch theme: shown by the SplashScreen API, then swapped for Theme.JustDo. -->
+    <style name="Theme.JustDo.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/justdo_iris</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/splash_icon_empty</item>
+        <item name="postSplashScreenTheme">@style/Theme.JustDo</item>
+    </style>
+</resources>

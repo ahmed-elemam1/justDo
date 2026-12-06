@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_projectdetail_title">المشروع</string>
+    <string name="feature_projectdetail_more">خيارات إضافية</string>
+    <string name="feature_projectdetail_archive">أرشفة المشروع</string>
+    <string name="feature_projectdetail_unarchive">إخراج المشروع من الأرشيف</string>
+    <string name="feature_projectdetail_delete">حذف المشروع</string>
+    <string name="feature_projectdetail_delete_title">حذف «%1$s»؟</string>
+    <plurals name="feature_projectdetail_delete_body">
+        <item quantity="zero">لا يمكن التراجع عن ذلك.</item>
+        <item quantity="one">ستُحذف مهمته الوحيدة أيضًا. لا يمكن التراجع عن ذلك.</item>
+        <item quantity="two">ستُحذف مهمتاه أيضًا. لا يمكن التراجع عن ذلك.</item>
+        <item quantity="few">ستُحذف مهامه الـ%d أيضًا. لا يمكن التراجع عن ذلك.</item>
+        <item quantity="many">ستُحذف مهامه الـ%d أيضًا. لا يمكن التراجع عن ذلك.</item>
+        <item quantity="other">ستُحذف مهامه الـ%d أيضًا. لا يمكن التراجع عن ذلك.</item>
+    </plurals>
+    <string name="feature_projectdetail_delete_body_empty">لا يمكن التراجع عن ذلك.</string>
+    <string name="feature_projectdetail_delete_confirm">حذف</string>
+    <string name="feature_projectdetail_cancel">إلغاء</string>
+    <string name="feature_projectdetail_status_active">نشط</string>
+    <string name="feature_projectdetail_status_completed">مكتمل</string>
+    <string name="feature_projectdetail_status_archived">مؤرشف</string>
+    <string name="feature_projectdetail_stat_tasks">المهام</string>
+    <string name="feature_projectdetail_stat_done">منجزة</string>
+    <string name="feature_projectdetail_stat_left">متبقية</string>
+    <string name="feature_projectdetail_range">%1$s – %2$s</string>
+    <string name="feature_projectdetail_started">بدأ في %1$s</string>
+    <string name="feature_projectdetail_section_open">غير منجزة</string>
+    <string name="feature_projectdetail_section_done">منجزة</string>
+    <string name="feature_projectdetail_today">اليوم</string>
+    <string name="feature_projectdetail_tomorrow">غدًا</string>
+    <string name="feature_projectdetail_yesterday">أمس</string>
+    <string name="feature_projectdetail_no_date">بلا تاريخ</string>
+    <string name="feature_projectdetail_empty_title">لا مهام بعد</string>
+    <string name="feature_projectdetail_empty_body">أضف أول مهمة وستظهر هنا.</string>
+    <string name="feature_projectdetail_add_task">إضافة مهمة</string>
+    <string name="feature_projectdetail_add_task_to_project">إضافة مهمة لهذا المشروع</string>
+    <string name="feature_projectdetail_no_matches">لا توجد مهام ضمن هذا الاختيار.</string>
+    <string name="feature_projectdetail_not_found">هذا المشروع لم يعد موجودًا.</string>
+</resources>

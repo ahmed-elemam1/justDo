@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_profile_title">حسابي</string>
+    <string name="feature_profile_add_name">أضف اسمك</string>
+    <string name="feature_profile_caption">تخطيطك في لمحة</string>
+    <string name="feature_profile_edit">تعديل</string>
+    <string name="feature_profile_stat_done">مهام منجزة</string>
+    <string name="feature_profile_stat_streak">أيام متتالية</string>
+    <plurals name="feature_profile_streak_days">
+        <item quantity="zero">%d يوم</item>
+        <item quantity="one">يوم واحد</item>
+        <item quantity="two">يومان</item>
+        <item quantity="few">%d أيام</item>
+        <item quantity="many">%d يومًا</item>
+        <item quantity="other">%d يوم</item>
+    </plurals>
+    <string name="feature_profile_stat_projects">المشاريع</string>
+    <string name="feature_profile_appearance">المظهر</string>
+    <string name="feature_profile_theme_system">النظام</string>
+    <string name="feature_profile_theme_light">فاتح</string>
+    <string name="feature_profile_theme_dark">داكن</string>
+    <string name="feature_profile_notifications">الإشعارات</string>
+    <string name="feature_profile_reminders">تذكيرات المهام</string>
+    <string name="feature_profile_reminders_body">قبل الموعد بربع ساعة افتراضيًا</string>
+    <string name="feature_profile_morning">ملخّص الصباح</string>
+    <string name="feature_profile_morning_body">يوميًا الساعة %1$s</string>
+    <string name="feature_profile_general">عام</string>
+    <string name="feature_profile_week_start">بداية الأسبوع</string>
+    <string name="feature_profile_language">اللغة</string>
+    <string name="feature_profile_language_phone_value">الهاتف (%1$s)</string>
+    <string name="feature_profile_language_phone">لغة الهاتف</string>
+    <string name="feature_profile_language_phone_unsupported">غير متوفرة بعد، لذا نستخدم %1$s</string>
+    <string name="feature_profile_language_note">يتبع justDo لغة هاتفك ما لم تختر لغة هنا.</string>
+    <string name="feature_profile_language_available">متوفرة في justDo</string>
+    <string name="feature_profile_about">عن justDo</string>
+    <string name="feature_profile_about_body">تطبيق مهام هادئ يعمل دون اتصال. مبني بـ Jetpack Compose وRoom وHilt وNavigation 3.</string>
+    <string name="feature_profile_version">الإصدار %1$s</string>
+    <string name="feature_profile_name_title">اسمك</string>
+    <string name="feature_profile_name_label">الاسم</string>
+    <string name="feature_profile_name_placeholder">بماذا نناديك؟</string>
+    <string name="feature_profile_save">حفظ</string>
+    <string name="feature_profile_cancel">إلغاء</string>
+    <string name="feature_profile_close">إغلاق</string>
+    <string name="feature_profile_notifications_off">إشعارات justDo متوقفة</string>
+    <string name="feature_profile_notifications_off_body">فعّلها لتصلك التذكيرات وملخّص الصباح.</string>
+    <string name="feature_profile_open_settings">فتح الإعدادات</string>
+    <string name="feature_profile_photo_error">تعذّر استخدام هذه الصورة. جرّب صورة أخرى.</string>
+</resources>

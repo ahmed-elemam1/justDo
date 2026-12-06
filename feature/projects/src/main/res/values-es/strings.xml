@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_projects_title">Proyectos</string>
+    <string name="feature_projects_summary">%1$d activos · %2$s</string>
+    <string name="feature_projects_search">Buscar</string>
+    <string name="feature_projects_new">Nuevo</string>
+    <string name="feature_projects_filter_active">Activos</string>
+    <string name="feature_projects_filter_completed">Completados</string>
+    <string name="feature_projects_filter_archived">Archivados</string>
+    <string name="feature_projects_tile_left">%1$s · quedan %2$d</string>
+    <string name="feature_projects_tile_all_done">%1$s · todo hecho</string>
+    <string name="feature_projects_tile_empty">Aún no hay tareas</string>
+    <string name="feature_projects_due_soon">Vence pronto</string>
+    <plurals name="feature_projects_days_left">
+        <item quantity="one">Queda %d día</item>
+        <item quantity="many">Quedan %d días</item>
+        <item quantity="other">Quedan %d días</item>
+    </plurals>
+    <string name="feature_projects_ends_today">Termina hoy</string>
+    <plurals name="feature_projects_ended_ago">
+        <item quantity="one">Terminó hace %d día</item>
+        <item quantity="many">Terminó hace %d días</item>
+        <item quantity="other">Terminó hace %d días</item>
+    </plurals>
+    <string name="feature_projects_progress_count">%1$d de %2$d tareas</string>
+    <string name="feature_projects_ends_on">Termina el %1$s</string>
+    <string name="feature_projects_empty_active_title">No hay proyectos activos</string>
+    <string name="feature_projects_empty_active_body">Empieza un proyecto para agrupar las tareas relacionadas.</string>
+    <string name="feature_projects_empty_completed_title">Aún no hay nada completado</string>
+    <string name="feature_projects_empty_completed_body">Termina todas las tareas de un proyecto y aparecerá aquí.</string>
+    <string name="feature_projects_empty_archived_title">No hay proyectos archivados</string>
+    <string name="feature_projects_empty_archived_body">Archiva un proyecto desde su página para guardarlo sin perder nada.</string>
+    <string name="feature_projects_new_project">Nuevo proyecto</string>
+</resources>

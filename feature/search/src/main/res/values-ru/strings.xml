@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_search_back">Назад</string>
+    <string name="feature_search_placeholder">Поиск задач и проектов</string>
+    <string name="feature_search_clear">Очистить поиск</string>
+    <string name="feature_search_filter_all">Все</string>
+    <string name="feature_search_filter_tasks">Задачи</string>
+    <string name="feature_search_filter_projects">Проекты</string>
+    <string name="feature_search_section_projects">Проекты · %1$d</string>
+    <string name="feature_search_section_tasks">Задачи · %1$d</string>
+    <string name="feature_search_recent">Недавние запросы</string>
+    <string name="feature_search_clear_recent">Очистить</string>
+    <string name="feature_search_hint_title">Найдите что угодно</string>
+    <string name="feature_search_hint_body">Ищите задачи и проекты по названию или заметкам.</string>
+    <string name="feature_search_no_results">По запросу «%1$s» ничего не найдено</string>
+    <string name="feature_search_no_results_body">Попробуйте другое слово или проверьте написание.</string>
+    <string name="feature_search_today">Сегодня</string>
+    <string name="feature_search_tomorrow">Завтра</string>
+    <string name="feature_search_yesterday">Вчера</string>
+    <string name="feature_search_day_with_time">%1$s, %2$s</string>
+</resources>

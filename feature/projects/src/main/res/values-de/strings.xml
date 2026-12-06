@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_projects_title">Projekte</string>
+    <string name="feature_projects_summary">%1$d aktiv · %2$s</string>
+    <string name="feature_projects_search">Suchen</string>
+    <string name="feature_projects_new">Neu</string>
+    <string name="feature_projects_filter_active">Aktiv</string>
+    <string name="feature_projects_filter_completed">Abgeschlossen</string>
+    <string name="feature_projects_filter_archived">Archiviert</string>
+    <string name="feature_projects_tile_left">%1$s · noch %2$d</string>
+    <string name="feature_projects_tile_all_done">%1$s · alles erledigt</string>
+    <string name="feature_projects_tile_empty">Noch keine Aufgaben</string>
+    <string name="feature_projects_due_soon">Bald fällig</string>
+    <plurals name="feature_projects_days_left">
+        <item quantity="one">Noch %d Tag</item>
+        <item quantity="other">Noch %d Tage</item>
+    </plurals>
+    <string name="feature_projects_ends_today">Endet heute</string>
+    <plurals name="feature_projects_ended_ago">
+        <item quantity="one">Vor %d Tag beendet</item>
+        <item quantity="other">Vor %d Tagen beendet</item>
+    </plurals>
+    <string name="feature_projects_progress_count">%1$d von %2$d Aufgaben</string>
+    <string name="feature_projects_ends_on">Endet am %1$s</string>
+    <string name="feature_projects_empty_active_title">Keine aktiven Projekte</string>
+    <string name="feature_projects_empty_active_body">Starte ein Projekt, um zusammengehörige Aufgaben zu bündeln.</string>
+    <string name="feature_projects_empty_completed_title">Noch nichts abgeschlossen</string>
+    <string name="feature_projects_empty_completed_body">Erledige alle Aufgaben eines Projekts, dann erscheint es hier.</string>
+    <string name="feature_projects_empty_archived_title">Keine archivierten Projekte</string>
+    <string name="feature_projects_empty_archived_body">Archiviere ein Projekt auf seiner Seite, um es wegzuräumen, ohne etwas zu verlieren.</string>
+    <string name="feature_projects_new_project">Neues Projekt</string>
+</resources>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_projectdetail_title">Projet</string>
+    <string name="feature_projectdetail_more">Plus d’options</string>
+    <string name="feature_projectdetail_archive">Archiver le projet</string>
+    <string name="feature_projectdetail_unarchive">Désarchiver le projet</string>
+    <string name="feature_projectdetail_delete">Supprimer le projet</string>
+    <string name="feature_projectdetail_delete_title">Supprimer « %1$s » ?</string>
+    <plurals name="feature_projectdetail_delete_body">
+        <item quantity="one">Sa tâche sera aussi supprimée. Cette action est irréversible.</item>
+        <item quantity="many">Ses %d tâches seront aussi supprimées. Cette action est irréversible.</item>
+        <item quantity="other">Ses %d tâches seront aussi supprimées. Cette action est irréversible.</item>
+    </plurals>
+    <string name="feature_projectdetail_delete_body_empty">Cette action est irréversible.</string>
+    <string name="feature_projectdetail_delete_confirm">Supprimer</string>
+    <string name="feature_projectdetail_cancel">Annuler</string>
+    <string name="feature_projectdetail_status_active">Actif</string>
+    <string name="feature_projectdetail_status_completed">Terminé</string>
+    <string name="feature_projectdetail_status_archived">Archivé</string>
+    <string name="feature_projectdetail_stat_tasks">Tâches</string>
+    <string name="feature_projectdetail_stat_done">Terminées</string>
+    <string name="feature_projectdetail_stat_left">Restantes</string>
+    <string name="feature_projectdetail_range">%1$s – %2$s</string>
+    <string name="feature_projectdetail_started">Commencé le %1$s</string>
+    <string name="feature_projectdetail_section_open">À faire</string>
+    <string name="feature_projectdetail_section_done">Terminées</string>
+    <string name="feature_projectdetail_today">Aujourd’hui</string>
+    <string name="feature_projectdetail_tomorrow">Demain</string>
+    <string name="feature_projectdetail_yesterday">Hier</string>
+    <string name="feature_projectdetail_no_date">Sans date</string>
+    <string name="feature_projectdetail_empty_title">Pas encore de tâches</string>
+    <string name="feature_projectdetail_empty_body">Ajoute la première tâche et elle apparaîtra ici.</string>
+    <string name="feature_projectdetail_add_task">Ajouter une tâche</string>
+    <string name="feature_projectdetail_add_task_to_project">Ajouter une tâche à ce projet</string>
+    <string name="feature_projectdetail_no_matches">Aucune tâche ne correspond à ce filtre.</string>
+    <string name="feature_projectdetail_not_found">Ce projet n’existe plus.</string>
+</resources>

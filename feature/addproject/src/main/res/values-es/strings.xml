@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_addproject_title">Nuevo proyecto</string>
+    <string name="feature_addproject_name">Nombre del proyecto</string>
+    <string name="feature_addproject_name_placeholder">p. ej., Rediseño de la app de compras</string>
+    <string name="feature_addproject_name_error">Ponle un nombre a tu proyecto</string>
+    <string name="feature_addproject_description">Descripción</string>
+    <string name="feature_addproject_description_placeholder">¿De qué trata este proyecto? (opcional)</string>
+    <string name="feature_addproject_colour">Color</string>
+    <string name="feature_addproject_icon">Icono</string>
+    <string name="feature_addproject_start">Fecha de inicio</string>
+    <string name="feature_addproject_end">Fecha de fin</string>
+    <string name="feature_addproject_no_end">Sin fecha de fin</string>
+    <string name="feature_addproject_create">Crear proyecto</string>
+    <string name="feature_addproject_ok">Aceptar</string>
+    <string name="feature_addproject_cancel">Cancelar</string>
+    <string name="feature_addproject_clear">Borrar</string>
+</resources>

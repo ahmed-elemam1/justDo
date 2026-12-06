@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_addproject_title">Nouveau projet</string>
+    <string name="feature_addproject_name">Nom du projet</string>
+    <string name="feature_addproject_name_placeholder">ex. Refonte de l’appli de courses</string>
+    <string name="feature_addproject_name_error">Donne un nom à ton projet</string>
+    <string name="feature_addproject_description">Description</string>
+    <string name="feature_addproject_description_placeholder">De quoi parle ce projet ? (facultatif)</string>
+    <string name="feature_addproject_colour">Couleur</string>
+    <string name="feature_addproject_icon">Icône</string>
+    <string name="feature_addproject_start">Date de début</string>
+    <string name="feature_addproject_end">Date de fin</string>
+    <string name="feature_addproject_no_end">Pas de date de fin</string>
+    <string name="feature_addproject_create">Créer le projet</string>
+    <string name="feature_addproject_ok">OK</string>
+    <string name="feature_addproject_cancel">Annuler</string>
+    <string name="feature_addproject_clear">Effacer</string>
+</resources>

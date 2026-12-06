@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_profile_title">Profil</string>
+    <string name="feature_profile_add_name">Ajoute ton prénom</string>
+    <string name="feature_profile_caption">Ton organisation en un coup d’œil</string>
+    <string name="feature_profile_edit">Modifier</string>
+    <string name="feature_profile_stat_done">Tâches terminées</string>
+    <string name="feature_profile_stat_streak">Série</string>
+    <plurals name="feature_profile_streak_days">
+        <item quantity="one">%d jour</item>
+        <item quantity="many">%d jours</item>
+        <item quantity="other">%d jours</item>
+    </plurals>
+    <string name="feature_profile_stat_projects">Projets</string>
+    <string name="feature_profile_appearance">Apparence</string>
+    <string name="feature_profile_theme_system">Système</string>
+    <string name="feature_profile_theme_light">Clair</string>
+    <string name="feature_profile_theme_dark">Sombre</string>
+    <string name="feature_profile_notifications">Notifications</string>
+    <string name="feature_profile_reminders">Rappels de tâches</string>
+    <string name="feature_profile_reminders_body">15 minutes avant, par défaut</string>
+    <string name="feature_profile_morning">Résumé du matin</string>
+    <string name="feature_profile_morning_body">Tous les jours à %1$s</string>
+    <string name="feature_profile_general">Général</string>
+    <string name="feature_profile_week_start">Début de la semaine</string>
+    <string name="feature_profile_language">Langue</string>
+    <string name="feature_profile_language_phone_value">Téléphone (%1$s)</string>
+    <string name="feature_profile_language_phone">Langue du téléphone</string>
+    <string name="feature_profile_language_phone_unsupported">Pas encore disponible, donc %1$s</string>
+    <string name="feature_profile_language_note">justDo suit la langue de ton téléphone, sauf si tu en choisis une ici.</string>
+    <string name="feature_profile_language_available">Disponibles dans justDo</string>
+    <string name="feature_profile_about">À propos de justDo</string>
+    <string name="feature_profile_about_body">Une appli de tâches sereine, qui fonctionne hors connexion. Conçue avec Jetpack Compose, Room, Hilt et Navigation 3.</string>
+    <string name="feature_profile_version">Version %1$s</string>
+    <string name="feature_profile_name_title">Ton prénom</string>
+    <string name="feature_profile_name_label">Prénom</string>
+    <string name="feature_profile_name_placeholder">Comment doit-on t’appeler ?</string>
+    <string name="feature_profile_save">Enregistrer</string>
+    <string name="feature_profile_cancel">Annuler</string>
+    <string name="feature_profile_close">Fermer</string>
+    <string name="feature_profile_notifications_off">Les notifications de justDo sont désactivées</string>
+    <string name="feature_profile_notifications_off_body">Active-les pour recevoir les rappels et le résumé du matin.</string>
+    <string name="feature_profile_open_settings">Ouvrir les réglages</string>
+    <string name="feature_profile_photo_error">Impossible d’utiliser cette image. Essaie avec une autre.</string>
+</resources>

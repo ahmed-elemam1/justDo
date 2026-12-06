@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="core_designsystem_back">Atrás</string>
+    <string name="core_designsystem_create">Crear</string>
+    <string name="core_designsystem_today">Hoy</string>
+    <plurals name="core_designsystem_focus_of_total">
+        <item quantity="one">de %d tarea hecha</item>
+        <item quantity="many">de %d tareas hechas</item>
+        <item quantity="other">de %d tareas hechas</item>
+    </plurals>
+    <plurals name="core_designsystem_focus_done_a11y">
+        <item quantity="one">%1$d de %2$d tarea hecha</item>
+        <item quantity="many">%1$d de %2$d tareas hechas</item>
+        <item quantity="other">%1$d de %2$d tareas hechas</item>
+    </plurals>
+    <string name="core_designsystem_mark_done">Marcar «%1$s» como hecha</string>
+    <string name="core_designsystem_mark_not_done">Marcar «%1$s» como pendiente</string>
+</resources>

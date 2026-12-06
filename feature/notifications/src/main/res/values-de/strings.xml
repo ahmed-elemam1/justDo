@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_notifications_title">Benachrichtigungen</string>
+    <string name="feature_notifications_settings">Benachrichtigungseinstellungen</string>
+    <string name="feature_notifications_needs_attention">Braucht Aufmerksamkeit</string>
+    <string name="feature_notifications_coming_up_today">Demnächst · Heute</string>
+    <string name="feature_notifications_coming_up_tomorrow">Demnächst · Morgen</string>
+    <string name="feature_notifications_reminder_at">Erinnerung um %1$s</string>
+    <string name="feature_notifications_reminder_at_project">Erinnerung um %1$s · %2$s</string>
+    <string name="feature_notifications_was_due_at">War fällig um %1$s</string>
+    <string name="feature_notifications_was_due">War fällig %1$s</string>
+    <string name="feature_notifications_was_due_day_time">War fällig %1$s, %2$s</string>
+    <string name="feature_notifications_yesterday">gestern</string>
+    <string name="feature_notifications_morning_summary">Morgenübersicht</string>
+    <plurals name="feature_notifications_morning_summary_tasks">
+        <item quantity="one">%d Aufgabe fällig</item>
+        <item quantity="other">%d Aufgaben fällig</item>
+    </plurals>
+    <string name="feature_notifications_morning_summary_none">Noch nichts fällig</string>
+    <string name="feature_notifications_caught_up_title">Alles im Griff</string>
+    <string name="feature_notifications_caught_up_body">Nichts überfällig und keine anstehenden Erinnerungen. Gib einer Aufgabe eine Uhrzeit und eine Erinnerung, dann erscheint sie hier.</string>
+    <string name="feature_notifications_add_task">Aufgabe hinzufügen</string>
+    <string name="feature_notifications_swipe_done">Erledigt</string>
+    <string name="feature_notifications_swipe_tomorrow">Morgen</string>
+    <string name="feature_notifications_swipe_turn_off">Aus</string>
+    <string name="feature_notifications_done_message">Als erledigt markiert</string>
+    <string name="feature_notifications_moved_message">Auf morgen verschoben</string>
+    <string name="feature_notifications_reminder_off_message">Erinnerung ausgeschaltet</string>
+    <string name="feature_notifications_undo">Rückgängig</string>
+</resources>

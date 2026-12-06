@@ -1,0 +1,74 @@
+<resources>
+    <string name="core_ui_status_todo">To do</string>
+    <string name="core_ui_status_in_progress">In progress</string>
+    <string name="core_ui_status_done">Done</string>
+    <string name="core_ui_status_overdue">Overdue</string>
+
+    <string name="core_ui_greeting_morning">Good morning</string>
+    <string name="core_ui_greeting_afternoon">Good afternoon</string>
+    <string name="core_ui_greeting_evening">Good evening</string>
+    <string name="core_ui_greeting_morning_named">Good morning, %1$s</string>
+    <string name="core_ui_greeting_afternoon_named">Good afternoon, %1$s</string>
+    <string name="core_ui_greeting_evening_named">Good evening, %1$s</string>
+    <string name="core_ui_category_work">Work</string>
+    <string name="core_ui_category_personal">Personal</string>
+    <string name="core_ui_category_study">Study</string>
+    <string name="core_ui_category_health">Health</string>
+    <string name="core_ui_category_home">Home &amp; errands</string>
+    <string name="core_ui_category_shopping">Shopping</string>
+    <string name="core_ui_category_finance">Finance</string>
+    <string name="core_ui_category_travel">Travel</string>
+    <string name="core_ui_color_iris">Iris</string>
+    <string name="core_ui_color_coral">Coral</string>
+    <string name="core_ui_color_amber">Amber</string>
+    <string name="core_ui_color_mint">Mint</string>
+    <string name="core_ui_color_sky">Sky</string>
+    <string name="core_ui_color_pink">Pink</string>
+
+    <string name="core_ui_icon_briefcase">Briefcase</string>
+    <string name="core_ui_icon_book">Book</string>
+    <string name="core_ui_icon_heart">Heart</string>
+    <string name="core_ui_icon_home">Home</string>
+    <string name="core_ui_icon_flag">Flag</string>
+    <string name="core_ui_icon_code">Code</string>
+    <string name="core_ui_icon_palette">Palette</string>
+    <string name="core_ui_icon_dumbbell">Dumbbell</string>
+    <string name="core_ui_icon_cart">Shopping cart</string>
+    <string name="core_ui_icon_plane">Plane</string>
+    <string name="core_ui_icon_wallet">Wallet</string>
+    <string name="core_ui_icon_cap">Graduation cap</string>
+
+    <string name="core_ui_filter_all">All</string>
+
+    <plurals name="core_ui_task_count">
+        <item quantity="one">%d task</item>
+        <item quantity="other">%d tasks</item>
+    </plurals>
+    <string name="core_ui_photo_title">Profile photo</string>
+    <string name="core_ui_photo_change">Change profile photo</string>
+    <string name="core_ui_photo_gallery">Choose from gallery</string>
+    <string name="core_ui_photo_camera">Take a photo</string>
+    <string name="core_ui_photo_remove">Remove photo</string>
+
+    <!-- Avatars -->
+    <string name="core_ui_avatar_title">Choose an avatar</string>
+    <string name="core_ui_avatar_caption">Pick one that feels like you. You can switch to a photo any time.</string>
+    <string name="core_ui_avatar_use">Use this avatar</string>
+    <!-- Each avatar's name, read by TalkBack and shown under the preview. m = man, f = woman (matters for gendered languages). -->
+    <string name="core_ui_avatar_m01">Developer</string>
+    <string name="core_ui_avatar_m02">Student</string>
+    <string name="core_ui_avatar_m03">Office worker</string>
+    <string name="core_ui_avatar_m04">Doctor</string>
+    <string name="core_ui_avatar_m05">Freelancer</string>
+    <string name="core_ui_avatar_m06">Fitness coach</string>
+    <string name="core_ui_avatar_m07">Photographer</string>
+    <string name="core_ui_avatar_m08">Engineer</string>
+    <string name="core_ui_avatar_f01">Designer</string>
+    <string name="core_ui_avatar_f02">Student</string>
+    <string name="core_ui_avatar_f03">Teacher</string>
+    <string name="core_ui_avatar_f04">Nurse</string>
+    <string name="core_ui_avatar_f05">Marketer</string>
+    <string name="core_ui_avatar_f06">Entrepreneur</string>
+    <string name="core_ui_avatar_f07">Fitness &amp; yoga</string>
+    <string name="core_ui_avatar_f08">Writer</string>
+</resources>

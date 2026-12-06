@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_notifications_title">Уведомления</string>
+    <string name="feature_notifications_settings">Настройки уведомлений</string>
+    <string name="feature_notifications_needs_attention">Требует внимания</string>
+    <string name="feature_notifications_coming_up_today">Скоро · Сегодня</string>
+    <string name="feature_notifications_coming_up_tomorrow">Скоро · Завтра</string>
+    <string name="feature_notifications_reminder_at">Напоминание в %1$s</string>
+    <string name="feature_notifications_reminder_at_project">Напоминание в %1$s · %2$s</string>
+    <string name="feature_notifications_was_due_at">Срок был в %1$s</string>
+    <string name="feature_notifications_was_due">Срок был %1$s</string>
+    <string name="feature_notifications_was_due_day_time">Срок был %1$s, %2$s</string>
+    <string name="feature_notifications_yesterday">вчера</string>
+    <string name="feature_notifications_morning_summary">Утренняя сводка</string>
+    <plurals name="feature_notifications_morning_summary_tasks">
+        <item quantity="one">%d задача на сегодня</item>
+        <item quantity="few">%d задачи на сегодня</item>
+        <item quantity="many">%d задач на сегодня</item>
+        <item quantity="other">%d задачи на сегодня</item>
+    </plurals>
+    <string name="feature_notifications_morning_summary_none">Пока ничего не запланировано</string>
+    <string name="feature_notifications_caught_up_title">Всё под контролем</string>
+    <string name="feature_notifications_caught_up_body">Просроченных задач нет, напоминаний пока тоже. Укажите для задачи время и напоминание, и оно появится здесь.</string>
+    <string name="feature_notifications_add_task">Добавить задачу</string>
+    <string name="feature_notifications_swipe_done">Готово</string>
+    <string name="feature_notifications_swipe_tomorrow">Завтра</string>
+    <string name="feature_notifications_swipe_turn_off">Выключить</string>
+    <string name="feature_notifications_done_message">Отмечено как выполненное</string>
+    <string name="feature_notifications_moved_message">Перенесено на завтра</string>
+    <string name="feature_notifications_reminder_off_message">Напоминание выключено</string>
+    <string name="feature_notifications_undo">Отменить</string>
+</resources>

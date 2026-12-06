@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_addtask_title">Новая задача</string>
+    <string name="feature_addtask_close">Закрыть</string>
+    <string name="feature_addtask_task_label">Задача</string>
+    <string name="feature_addtask_task_placeholder">Что нужно сделать?</string>
+    <string name="feature_addtask_title_error">Дайте задаче название</string>
+    <string name="feature_addtask_category">Категория</string>
+    <string name="feature_addtask_project">Проект</string>
+    <string name="feature_addtask_no_project">Без проекта</string>
+    <string name="feature_addtask_date">Дата</string>
+    <string name="feature_addtask_time">Время</string>
+    <string name="feature_addtask_no_time">В любое время</string>
+    <string name="feature_addtask_today">Сегодня</string>
+    <string name="feature_addtask_tomorrow">Завтра</string>
+    <string name="feature_addtask_remind_me">Напомнить</string>
+    <string name="feature_addtask_remind_before">За %1$s</string>
+    <string name="feature_addtask_remind_needs_time">Укажите время, чтобы получить напоминание</string>
+    <string name="feature_addtask_remind_off">Нет</string>
+    <plurals name="feature_addtask_minutes">
+        <item quantity="one">%d мин</item>
+        <item quantity="few">%d мин</item>
+        <item quantity="many">%d мин</item>
+        <item quantity="other">%d мин</item>
+    </plurals>
+    <string name="feature_addtask_one_hour">1 час</string>
+    <string name="feature_addtask_notes">Заметки</string>
+    <string name="feature_addtask_notes_placeholder">Добавьте подробности (необязательно)</string>
+    <string name="feature_addtask_save">Добавить задачу</string>
+    <string name="feature_addtask_ok">ОК</string>
+    <string name="feature_addtask_cancel">Отмена</string>
+    <string name="feature_addtask_clear">Очистить</string>
+    <string name="feature_addtask_pick_time">Выберите время</string>
+    <string name="feature_addtask_edit_title">Изменить задачу</string>
+    <string name="feature_addtask_save_changes">Сохранить</string>
+</resources>
